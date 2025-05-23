@@ -1,16 +1,74 @@
 [
   {
     "id": "Q1",
-    "ka": "3",
-    "question": "Which of the following is a task in the Requirements Life Cycle Management knowledge area?",
-    "options": ["Stakeholder Engagement", "Trace Requirements", "Solution Evaluation", "Plan Business Analysis"],
-    "correct": "Trace Requirements"
+    "ka": "1",
+    "question": "What is the primary purpose of the Business Analysis Planning and Monitoring knowledge area?",
+    "options": [
+      "Define the business need",
+      "Plan the business analysis approach",
+      "Elicit requirements",
+      "Manage stakeholder engagement"
+    ],
+    "correct": "Plan the business analysis approach"
   },
   {
     "id": "Q2",
+    "ka": "2",
+    "question": "Which technique is commonly used in the Elicitation and Collaboration knowledge area to gather information from stakeholders?",
+    "options": [
+      "Benchmarking",
+      "Brainstorming",
+      "Prototyping",
+      "SWOT Analysis"
+    ],
+    "correct": "Brainstorming"
+  },
+  {
+    "id": "Q3",
+    "ka": "3",
+    "question": "In the Requirements Life Cycle Management knowledge area, what is the purpose of requirements traceability?",
+    "options": [
+      "To ensure each requirement adds business value",
+      "To manage changes to requirements",
+      "To link requirements to their origin and track them throughout the project",
+      "To prioritize requirements based on stakeholder needs"
+    ],
+    "correct": "To link requirements to their origin and track them throughout the project"
+  },
+  {
+    "id": "Q4",
     "ka": "4",
-    "question": "What is the primary goal of the Strategy Analysis knowledge area?",
-    "options": ["Evaluate Solutions", "Identify Stakeholders", "Define Future State", "Validate Requirements"],
-    "correct": "Define Future State"
+    "question": "What is the goal of the Strategy Analysis knowledge area?",
+    "options": [
+      "Define the future state",
+      "Validate requirements",
+      "Plan business analysis activities",
+      "Manage stakeholder collaboration"
+    ],
+    "correct": "Define the future state"
+  },
+  {
+    "id": "Q5",
+    "ka": "5",
+    "question": "Which task is part of the Requirements Analysis and Design Definition knowledge area?",
+    "options": [
+      "Conduct elicitation",
+      "Define design options",
+      "Plan stakeholder engagement",
+      "Assess solution performance"
+    ],
+    "correct": "Define design options"
+  },
+  {
+    "id": "Q6",
+    "ka": "6",
+    "question": "In the Solution Evaluation knowledge area, what is the purpose of measuring solution performance?",
+    "options": [
+      "To identify stakeholders",
+      "To validate requirements",
+      "To assess the value delivered by a solution",
+      "To define the business need"
+    ],
+    "correct": "To assess the value delivered by a solution"
   }
 ]
