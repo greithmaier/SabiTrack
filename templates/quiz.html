@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>CBAP QuizMu</title>
+  <title>CBAP Prep</title>
 </head>
 <body>
-  <h1>CBAP Practice</h1>
+  <br><br>
   <form method="POST" action="/submit">
     <p><strong>{{ question['question'] }}</strong></p>
     {% for opt in question['options'] %}
@@ -17,7 +17,6 @@
   </form>
   <br><br>
   <p><a href="/stats">View Stats 📊</a></p>
-  <br><br>
   <p><a href="/logout">Logout</a></p>
 </body>
 </html>
