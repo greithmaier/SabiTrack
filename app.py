@@ -1,8 +1,9 @@
-from flask import Flask, render_template, request, redirect, session, url_for
+from flask import Flask, render_template, request, redirect, session, url_for, send_file
 from db import init_db, save_answer, get_stats
 import json
 import random
-from db import init_db
+import io
+
 init_db()
 
 USERNAME = "gunther"
@@ -59,8 +60,27 @@ def logout():
     session.pop("user", None)
     return redirect("/login")
 
-import io
-from flask import send_file
+@app.route("/import_db", methods=["GET", "POST"])
+def import_db():
+    if request.method == "POST":
+        f = request.files['file']
+        if not f:
+            return "No file", 400
+        content = f.stream.read().decode()
+        with get_conn() as conn:
+            with conn.cursor() as cur:
+                cur.execute("DELETE FROM answers")  # clear old data first
+                cur.copy_expert("COPY answers FROM STDIN WITH CSV HEADER", io.StringIO(content))
+            conn.commit()
+        return redirect("/stats")
+    return '''
+        <h2>Upload DB dump (CSV)</h2>
+        <form method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv" required>
+            <button type="submit">Upload</button>
+        </form>
+    '''
+
 
 @app.route("/export_db")
 def export_db():
