@@ -59,5 +59,22 @@ def logout():
     session.pop("user", None)
     return redirect("/login")
 
+import io
+from flask import send_file
+
+@app.route("/export_db")
+def export_db():
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("COPY answers TO STDOUT WITH CSV HEADER")
+            output = io.StringIO()
+            cur.copy_expert("COPY answers TO STDOUT WITH CSV HEADER", output)
+            output.seek(0)
+            return send_file(io.BytesIO(output.read().encode()), 
+                             download_name="quizmu_export.csv",
+                             as_attachment=True,
+                             mimetype='text/csv')
+
+
 if __name__ == "__main__":
     app.run(debug=True)
