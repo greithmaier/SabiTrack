@@ -62,7 +62,7 @@ def logout():
 
 @app.route("/import_db", methods=["GET", "POST"])
 def import_db():
-    if not session.get("logged_in"):
+    if "user" not in session:
         return redirect("/login")
 
     if request.method == "POST":
@@ -90,7 +90,7 @@ def import_db():
 
 @app.route("/export_db")
 def export_db():
-    if not session.get("logged_in"):
+    if "user" not in session:
         return redirect("/login")
     with get_conn() as conn:
         with conn.cursor() as cur:
