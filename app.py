@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, session, url_for
-from db import init_db, save_result, get_stats
+from db import init_db, save_answer, get_stats
 import json
 import random
 from db import init_db
@@ -30,7 +30,7 @@ def submit():
     correct = request.form["correct"]
     user_answer = request.form["answer"]
     is_correct = (user_answer == correct)
-    save_result(q_id, user_answer, is_correct)
+    save_answer(q_id, user_answer, is_correct)
     return redirect("/")
 
 @app.route("/stats")
