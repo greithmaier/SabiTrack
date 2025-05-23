@@ -1,29 +1,34 @@
-import sqlite3
+import os
+import psycopg2
+from psycopg2.extras import RealDictCursor
+from datetime import datetime
+
+DATABASE_URL = os.environ["DATABASE_URL"]
+
+def get_conn():
+    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)
 
 def init_db():
-    with sqlite3.connect("quiz.db") as conn:
-        c = conn.cursor()
-        c.execute("""
-        CREATE TABLE IF NOT EXISTS results (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            question_id TEXT,
-            user_answer TEXT,
-            correct INTEGER,
-            timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
-        )
-        """)
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("""
+                CREATE TABLE IF NOT EXISTS answers (
+                    id SERIAL PRIMARY KEY,
+                    question_id TEXT NOT NULL,
+                    correct BOOLEAN NOT NULL,
+                    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                );
+            """)
         conn.commit()
 
-def save_result(q_id, answer, correct):
-    with sqlite3.connect("quiz.db") as conn:
-        c = conn.cursor()
-        c.execute("INSERT INTO results (question_id, user_answer, correct) VALUES (?, ?, ?)",
-                  (q_id, answer, int(correct)))
+def save_answer(question_id, correct):
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("INSERT INTO answers (question_id, correct) VALUES (%s, %s)", (question_id, correct))
         conn.commit()
 
 def get_stats():
-    with sqlite3.connect("quiz.db") as conn:
-        c = conn.cursor()
-        c.execute("SELECT COUNT(*), SUM(correct) FROM results")
-        total, correct = c.fetchone()
-        return {"total": total or 0, "correct": correct or 0}
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("SELECT COUNT(*) FILTER (WHERE correct) AS correct, COUNT(*) AS total FROM answers")
+            return cur.fetchone()
