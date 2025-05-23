@@ -5,7 +5,8 @@
   <link rel="icon" href="{{ url_for('static', filename='enso_fancy.svg') }}" type="image/svg+xml">
 </head>
 <body>
-  <br><br>
+  <h1>CBAP Prep</h1>
+  <br>
   <form method="POST" action="/submit">
     <p><strong>{{ question['question'] }}</strong></p>
     {% for opt in question['options'] %}
