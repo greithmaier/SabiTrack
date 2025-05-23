@@ -15,16 +15,17 @@ def init_db():
                 CREATE TABLE IF NOT EXISTS answers (
                     id SERIAL PRIMARY KEY,
                     question_id TEXT NOT NULL,
+                    knowledge_area TEXT NOT NULL,
                     correct BOOLEAN NOT NULL,
                     timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
                 );
             """)
         conn.commit()
 
-def save_answer(question_id, correct):
+def save_answer(question_id, knowledge_area, correct):
     with get_conn() as conn:
         with conn.cursor() as cur:
-            cur.execute("INSERT INTO answers (question_id, correct) VALUES (%s, %s)", (question_id, correct))
+            cur.execute("INSERT INTO answers (question_id, knowledge_area, correct) VALUES (%s, %s, %s)", (question_id, knowledge_area, correct))
         conn.commit()
 
 def get_stats():
