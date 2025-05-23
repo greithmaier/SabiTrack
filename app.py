@@ -3,12 +3,12 @@ from db import init_db, save_result, get_stats
 import json
 import random
 
-app.secret_key = "mu-is-the-gate"  # keep secret in prod
 USERNAME = "gunther"
 PASSWORD = "mu123"
 
 
 app = Flask(__name__)
+app.secret_key = "mu-is-the-gate"  # keep secret in prod
 init_db()
 
 with open("questions.json") as f:
