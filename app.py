@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, session, url_for, send_file
-from db import init_db, save_answer, get_stats
+from db import init_db, save_answer, get_stats, get_conn
 import json
 import random
 import io
