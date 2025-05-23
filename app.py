@@ -30,7 +30,7 @@ def submit():
     correct = request.form["correct"]
     user_answer = request.form["answer"]
     is_correct = (user_answer == correct)
-    save_answer(q_id, user_answer, is_correct)
+    save_answer(q_id, is_correct)
     return redirect("/")
 
 @app.route("/stats")
