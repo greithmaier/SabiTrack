@@ -26,7 +26,10 @@ def submit():
 @app.route("/stats")
 def stats():
     data = get_stats()
-    return data
+    correct = data["correct"]
+    total = data["total"]
+    incorrect = total - correct
+    return render_template("stats.html", correct=correct, incorrect=incorrect)
 
 if __name__ == "__main__":
     app.run(debug=True)
