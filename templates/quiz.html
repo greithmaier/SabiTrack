@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CBAP QuizMu</title>
+</head>
+<body>
+  <h1>CBAP Practice</h1>
+  <form method="POST" action="/submit">
+    <p><strong>{{ question['question'] }}</strong></p>
+    {% for opt in question['options'] %}
+      <input type="radio" name="answer" value="{{ opt }}" required> {{ opt }}<br>
+    {% endfor %}
+    <input type="hidden" name="q_id" value="{{ question['id'] }}">
+    <input type="hidden" name="correct" value="{{ question['correct'] }}">
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
