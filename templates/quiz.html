@@ -11,6 +11,7 @@
       <input type="radio" name="answer" value="{{ opt }}" required> {{ opt }}<br>
     {% endfor %}
     <input type="hidden" name="q_id" value="{{ question['id'] }}">
+    <input type="hidden" name="k_a" value="{{ question['ka'] }}">
     <input type="hidden" name="correct" value="{{ question['correct'] }}">
     <button type="submit">Submit</button>
   </form>
