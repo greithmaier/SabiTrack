@@ -1,7 +1,12 @@
-from flask import Flask, render_template, request, redirect
+from flask import Flask, render_template, request, redirect, session, url_for
 from db import init_db, save_result, get_stats
 import json
 import random
+
+app.secret_key = "mu-is-the-gate"  # keep secret in prod
+USERNAME = "gunther"
+PASSWORD = "mu123"
+
 
 app = Flask(__name__)
 init_db()
