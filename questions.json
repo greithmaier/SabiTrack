@@ -1,12 +1,14 @@
 [
   {
     "id": "Q1",
+    "ka": "3",
     "question": "Which of the following is a task in the Requirements Life Cycle Management knowledge area?",
     "options": ["Stakeholder Engagement", "Trace Requirements", "Solution Evaluation", "Plan Business Analysis"],
     "correct": "Trace Requirements"
   },
   {
     "id": "Q2",
+    "ka": "4",
     "question": "What is the primary goal of the Strategy Analysis knowledge area?",
     "options": ["Evaluate Solutions", "Identify Stakeholders", "Define Future State", "Validate Requirements"],
     "correct": "Define Future State"
