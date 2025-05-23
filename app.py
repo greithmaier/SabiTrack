@@ -16,11 +16,15 @@ with open("questions.json") as f:
 
 @app.route("/")
 def quiz():
+    if "user" not in session:
+        return redirect("/login")
     question = random.choice(QUESTIONS)
     return render_template("quiz.html", question=question)
 
 @app.route("/submit", methods=["POST"])
 def submit():
+    if "user" not in session:
+        return redirect("/login")
     q_id = request.form["q_id"]
     correct = request.form["correct"]
     user_answer = request.form["answer"]
@@ -30,11 +34,28 @@ def submit():
 
 @app.route("/stats")
 def stats():
+    if "user" not in session:
+        return redirect("/login")
     data = get_stats()
     correct = data["correct"]
     total = data["total"]
     incorrect = total - correct
     return render_template("stats.html", correct=correct, incorrect=incorrect)
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+    if request.method == "POST":
+        if request.form["username"] == USERNAME and request.form["password"] == PASSWORD:
+            session["user"] = USERNAME
+            return redirect("/")
+        else:
+            return "Invalid credentials", 401
+    return render_template("login.html")
+
+@app.route("/logout")
+def logout():
+    session.pop("user", None)
+    return redirect("/login")
 
 if __name__ == "__main__":
     app.run(debug=True)
