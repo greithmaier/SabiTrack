@@ -27,10 +27,11 @@ def submit():
     if "user" not in session:
         return redirect("/login")
     q_id = request.form["q_id"]
+    k_a = request.form["k_a"]
     correct = request.form["correct"]
     user_answer = request.form["answer"]
     is_correct = (user_answer == correct)
-    save_answer(q_id, is_correct)
+    save_answer(q_id, k_a, is_correct)
     return redirect("/")
 
 @app.route("/stats")
