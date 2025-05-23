@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Stats</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Your Progress</h1>
+  <canvas id="quizChart" width="400" height="200"></canvas>
+  <script>
+    const ctx = document.getElementById('quizChart').getContext('2d');
+    const quizChart = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Correct', 'Incorrect'],
+        datasets: [{
+          label: 'Answers',
+          data: [{{ correct }}, {{ incorrect }}],
+          backgroundColor: [
+            'rgba(75, 192, 192, 0.7)',
+            'rgba(255, 99, 132, 0.7)'
+          ],
+          borderColor: [
+            'rgba(75, 192, 192, 1)',
+            'rgba(255, 99, 132, 1)'
+          ],
+          borderWidth: 1
+        }]
+      },
+      options: {
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
