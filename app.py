@@ -104,6 +104,16 @@ def export_db():
                 mimetype='text/csv'
             )
 
+@app.route("/clear_db", methods=["POST"])
+def clear_db():
+    if "user" not in session:
+        return redirect("/login")
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("DELETE FROM answers")
+        conn.commit()
+    return redirect("/stats")
+
 
 if __name__ == "__main__":
     app.run(debug=True)
