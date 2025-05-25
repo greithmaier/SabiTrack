@@ -1,24 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>CBAP Prep</title>
+  <meta charset="UTF-8">
+  <title>CBAP Prep – SabiTrack</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="{{ url_for('static', filename='enso_fancy.svg') }}" type="image/svg+xml">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f5f1;
+      color: #333;
+      margin: 0;
+      padding: 1em;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    button {
+      background-color: #4caf50;
+      color: white;
+      padding: 0.6em 1.2em;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 1em;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    a {
+      color: #336699;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 1.5em;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9em;
+      margin-top: 2em;
+    }
+
+    .radio-option {
+      margin: 0.5em 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3em;
+      font-size: 0.8em;
+      color: #888;
+    }
+  </style>
 </head>
 <body>
-  <h1>CBAP Prep</h1>
-  <br>
+
+  <h1>📘 SabiTrack – CBAP Prep</h1>
+
   <form method="POST" action="/submit">
-    <p><strong>{{ question['question'] }}</strong></p>
+    <p><strong>🧠 {{ question['question'] }}</strong></p>
     {% for opt in question['options'] %}
-      <input type="radio" name="answer" value="{{ opt }}" required> {{ opt }}<br>
+      <div class="radio-option">
+        <input type="radio" name="answer" value="{{ opt }}" required> {{ opt }}
+      </div>
     {% endfor %}
+
     <input type="hidden" name="q_id" value="{{ question['id'] }}">
     <input type="hidden" name="k_a" value="{{ question['ka'] }}">
     <input type="hidden" name="correct" value="{{ question['correct'] }}">
-    <button type="submit">Submit</button>
+    <button type="submit">Submit Answer ✅</button>
   </form>
-  <br><br>
-  <p><a href="/stats">View Stats 📊</a></p>
-  <p><a href="/logout">Logout</a></p>
+
+  <div class="nav">
+    <a href="/stats">📊 View Progress</a>
+    <a href="/logout">🚪 Logout</a>
+  </div>
+
+  <footer>
+    🌸 One question at a time, like a petal falling. Stay with it.
+  </footer>
+
 </body>
 </html>
