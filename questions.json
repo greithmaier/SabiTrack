@@ -1,6 +1,6 @@
 [
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00Sariah has just completed her required tasks as prescribed by the business analysis plan. Although the project is completed, how can Sariah continue to deliver value to the enterprise?",
+    "question": "Sariah has just completed her required tasks as prescribed by the business analysis plan. Although the project is completed, how can Sariah continue to deliver value to the enterprise?",
     "options": [
       "Sariah does not have any further work to complete as she has done what the project manager has asked of her.",
       "Sariah needs to conduct a readiness assessment to determine if the organization is ready for additional changes.",
@@ -48,7 +48,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00Susan is a business analyst developing a screen mock-up for a key stakeholder showing fields from a data model. Which of the following is true?",
+    "question": "Susan is a business analyst developing a screen mock-up for a key stakeholder showing fields from a data model. Which of the following is true?",
     "options": [
       "Susan is assisting the architect and developer to complete their deliverables",
       "Susan is defining the design of some aspect of the solution based upon elicited requirements",
@@ -96,7 +96,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00Which of the following is NOT true about a \"task\" in the BABOK?",
+    "question": "Which of the following is NOT true about a \"task\" in the BABOK?",
     "options": [
       "The definition of a given task is universally applicable to business analysis efforts, independent of the initiative type.",
       "A task is a discrete piece of work that may be performed formally or informally as a part of business analysis.",
@@ -144,7 +144,7 @@
     "ka": "0"
   },
   {
-    "question": "The BABOK poses basic questions that are answered as the BA navigates through the requirements and design cycle. What is the order of the four questions in which they are processed during the design cycle?",
+    "question": "What is the order of the four questions in which they are processed during the design cycle?",
     "options": [
       "What are the needs?; What are the conditions?; Why do I want it?; What do I want?",
       "Why do I want it?; What are the needs?; What are the conditions?; What do I want?",
@@ -156,7 +156,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Incorrect Mark 0.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which of the following is the best definition of a business analyst?",
+    "question": "Which of the following is the best definition of a business analyst?",
     "options": [
       "A trusted advisor to business personnel.",
       "A trust advisor to all stakeholders identified during the course of the business analysis life cycle.",
@@ -192,7 +192,7 @@
     "ka": "0"
   },
   {
-    "question": "A business analyst has been assigned to a new initiative that is very complex and requires a detailed solution that drives a significant change from how the organization currently conducts business. How can the business analyst go about understanding the nature of this initiative?",
+    "question": "How can the business analyst go about understanding the nature of this initiative?",
     "options": [
       "Gain a thorough comprehension of the current state of the organization to determine what activities need to be completed to move to a desired future state",
       "Identify all major stakeholders",
@@ -216,7 +216,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 20 Correct Mark 1.00 out of 1.00 Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Incorrect Mark 0.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00In the requirements life cycle management knowledge area, which is the core concept that maintains requirements for reuse to extend value beyond the current initiative?",
+    "question": "In the requirements life cycle management knowledge area, which is the core concept that maintains requirements for reuse to extend value beyond the current initiative?",
     "options": [
       "Value",
       "Context",
@@ -276,7 +276,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 Which of the following is the best definition of a \"need\" which is an input to many BA tasks?",
+    "question": "Which of the following is the best definition of a \"need\" which is an input to many BA tasks?",
     "options": [
       "A problem or opportunity to be addressed",
       "The perceived gap between business goals and the current state environment",
@@ -288,7 +288,7 @@
     "ka": "0"
   },
   {
-    "question": "Excellent - You passed the exam! Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00Haruto, a renowned business analysis expert, was explaining the relationship between organizations and initiatives as described in the BABOK. Which of the following is the explanation Haruto offered?",
+    "question": "Haruto, a renowned business analysis expert, was explaining the relationship between organizations and initiatives as described in the BABOK. Which of the following is the explanation Haruto offered?",
     "options": [
       "Organizations often have a clearly defined boundary and operate on a continuous basis, as opposed to an initiative or project team, which may be disbanded once its objectives are achieved",
       "A \"project\" is a type of \"organization\"",
@@ -297,54 +297,6 @@
     ],
     "correct": "Organizations often have a clearly defined boundary and operate on a continuous basis, as opposed to an initiative or project team, which may be disbanded once its objectives are achieved",
     "id": "Q25",
-    "ka": "0"
-  },
-  {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00Which of the following is the best definition of a \"need\" which is an input to many BA tasks?",
-    "options": [
-      "A need is synonymous with business requirements",
-      "A need is synonymous with a requirement",
-      "A problem or opportunity to be addressed",
-      "The perceived gap between business goals and the current state environment"
-    ],
-    "correct": "A problem or opportunity to be addressed",
-    "id": "Q29",
-    "ka": "0"
-  },
-  {
-    "question": "Sariah has just completed her required tasks as prescribed by the business analysis plan. Although the project is completed, how can Sariah continue to deliver value to the enterprise?",
-    "options": [
-      "Sariah can create test plans to confirm adoption of the changes by personnel.",
-      "Sariah needs to be prepared to conduct analysis in support of enterprise evolution and continuous improvement",
-      "Sariah needs to conduct a readiness assessment to determine if the organization is ready for additional changes.",
-      "Sariah does not have any further work to complete as she has done what the project manager has asked of her."
-    ],
-    "correct": "Sariah needs to be prepared to conduct analysis in support of enterprise evolution and continuous improvement",
-    "id": "Q30",
-    "ka": "0"
-  },
-  {
-    "question": "In the requirements life cycle management knowledge area, which is the core concept that maintains requirements for reuse to extend value beyond the current initiative?",
-    "options": [
-      "Traceability",
-      "Value",
-      "Context",
-      "Solution"
-    ],
-    "correct": "Value",
-    "id": "Q32",
-    "ka": "0"
-  },
-  {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00Which of the following is NOT true about a \"task\" in the BABOK?",
-    "options": [
-      "The definition of a given task is universally applicable to business analysis efforts, independent of the initiative type.",
-      "The definition of a given task changes according to the initiative type.",
-      "A task is a discrete piece of work that may be performed formally or informally as a part of business analysis.",
-      "The performance of a task should create value."
-    ],
-    "correct": "The definition of a given task changes according to the initiative type.",
-    "id": "Q34",
     "ka": "0"
   },
   {
@@ -360,19 +312,7 @@
     "ka": "0"
   },
   {
-    "question": "Which of the following is the best definition of a business analyst?",
-    "options": [
-      "A trust advisor to all stakeholders identified during the course of the business analysis life cycle.",
-      "Any person who performs business analysis tasks described in the BABOK, no matter their job title.",
-      "Any person who holds that title or role in an organization.",
-      "A trusted advisor to business personnel."
-    ],
-    "correct": "Any person who performs business analysis tasks described in the BABOK, no matter their job title.",
-    "id": "Q36",
-    "ka": "0"
-  },
-  {
-    "question": "planning. The correct answer is: The practice of enabling change in an enterprise by defining needs and recommending solutions that deliver value to stakeholders. Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which of the following is true regarding the six knowledge areas contained within the BABOK?",
+    "question": "Which of the following is true regarding the six knowledge areas contained within the BABOK?",
     "options": [
       "The knowledge areas support the delivery of business value before, during, and after the life cycle of a project.",
       "The knowledge areas describe the process of business analysis within the context of a project.",
@@ -384,43 +324,7 @@
     "ka": "0"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00Which is NOT a true statement regarding the role of a business analyst?",
-    "options": [
-      "The business analyst discovers, synthesizes, and analyzes information from a variety of sources within an organization.",
-      "The business analyst plays a role in aligning the designed solutions with stakeholder needs.",
-      "The business analyst selects the projects that best meet the organization's strategic initiatives after performing analysis activities.",
-      "The business analyst plays a role in aligning the delivered solutions with stakeholder needs."
-    ],
-    "correct": "The business analyst selects the projects that best meet the organization's strategic initiatives after performing analysis activities.",
-    "id": "Q43",
-    "ka": "0"
-  },
-  {
-    "question": "Susan is a business analyst developing a screen mock-up for a key stakeholder showing fields from a data model. Which of the following is true?",
-    "options": [
-      "Susan is defining the design of some aspect of the solution based upon elicited requirements",
-      "Susan is working both as a business analyst and a design architect",
-      "Susan is eliciting requirements and using the data model fields to understand user needs",
-      "Susan is assisting the architect and developer to complete their deliverables"
-    ],
-    "correct": "Susan is defining the design of some aspect of the solution based upon elicited requirements",
-    "id": "Q47",
-    "ka": "0"
-  },
-  {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 Business analysis can be performed from a diverse array of perspectives. Which of the following is NOT a perspective outlined in the BABOK?",
-    "options": [
-      "Waterfall",
-      "Agile",
-      "Business intelligence",
-      "Business process management"
-    ],
-    "correct": "Waterfall",
-    "id": "Q48",
-    "ka": "0"
-  },
-  {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Incorrect Mark 0.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00What is the purpose of conducting a thorough stakeholder analysis?",
+    "question": "What is the purpose of conducting a thorough stakeholder analysis?",
     "options": [
       "To plan, establish, and maintain an effective working relationship with the stakeholders.",
       "Will be required when documenting stakeholder engagement package.",
@@ -468,7 +372,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Incorrect Mark 0.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00Stakeholder management includes the process required to identify the people, groups, or organizations that could impact or be impacted by the project initiative. Which set of stakeholders accurately represents those that would be involved in the business analysis planning and monitoring knowledge area?",
+    "question": "Stakeholder management includes the process required to identify the people, groups, or organizations that could impact or be impacted by the project initiative. Which set of stakeholders accurately represents those that would be involved in the business analysis planning and monitoring knowledge area?",
     "options": [
       "Domain subject matter expert, project manager, regulator, sponsor, customer, end user, supplier.",
       "Project manager, regulator, sponsor, customer, end user, supplier, domain subject matter expert, operational support.",
@@ -528,7 +432,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00Douglas McGregor's 'XY Theory' characterizes the Theory X management style as results-driven. What is the appropriate action to take if the BA on the team has a Theory X manager?",
+    "question": "What is the appropriate action to take if the BA on the team has a Theory X manager?",
     "options": [
       "Interpret the manager's direction as 'guidelines' that the BA lead can use with a great degree of discretion when determining priorities and methods.",
       "Pay special attention to deliverables, rather than how they are produced.",
@@ -576,7 +480,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Incorrect Mark 0.00 out of 1.00 Question 18 Incorrect Mark 0.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which technique would Nick employ to help identify the underlying cause of variances from what he expected?",
+    "question": "Which technique would Nick employ to help identify the underlying cause of variances from what he expected?",
     "options": [
       "Variance analysis.",
       "Root cause analysis.",
@@ -636,7 +540,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Incorrect Mark 0.00 out of 1.00 Question 24 Incorrect Mark 0.00 out of 1.00Elements included in the plan business analysis approach task include which of the following?",
+    "question": "Elements included in the plan business analysis approach task include which of the following?",
     "options": [
       "Planning approach, formality and level of detail of deliverables, business analysis activities, timing of business analysis work, complexity and risk, acceptance, attitudes.",
       "Planning approach, perform stakeholder analysis, business analysis activities, timing of business analysis work, complexity and risk, acceptance.",
@@ -648,7 +552,7 @@
     "ka": "1"
   },
   {
-    "question": "A lead business analyst is leading the project team in defining the solution approach by identifying opportunities to improve the business. Which technique would be MOST helpful in carrying out this activity?",
+    "question": "Which technique would be MOST helpful in carrying out this activity?",
     "options": [
       "Brainstorming.",
       "Value stream mapping (VSM).",
@@ -696,7 +600,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 How is the technique of risk analysis and management used in the plan stakeholder engagement task?",
+    "question": "How is the technique of risk analysis and management used in the plan stakeholder engagement task?",
     "options": [
       "Used to identify risky stakeholders.",
       "Used to analyze stakeholders.",
@@ -708,7 +612,7 @@
     "ka": "1"
   },
   {
-    "question": "You did not pass the exam. Question 1 Incorrect Mark 0.00 out of 1.00 Question 2 Incorrect Mark 0.00 out of 1.00 Question 3 Incorrect Mark 0.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00Which business analysis stakeholder role is involved in all tasks performed to organize and coordinate the efforts of business analyst and stakeholders?",
+    "question": "Which business analysis stakeholder role is involved in all tasks performed to organize and coordinate the efforts of business analyst and stakeholders?",
     "options": [
       "Regulator.",
       "Domain SME.",
@@ -756,7 +660,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Incorrect Mark 0.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00You are a business analyst in an initiative during which an analysis of the business analysis performance has just been completed. Which of the following actions would you take depending on the analysis results?",
+    "question": "You are a business analyst in an initiative during which an analysis of the business analysis performance has just been completed. Which of the following actions would you take depending on the analysis results?",
     "options": [
       "Preventive, corrective, or improvement.",
       "Avoid, transfer, or mitigate.",
@@ -816,7 +720,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Incorrect Mark 0.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Incorrect Mark 0.00 out of 1.00You are the business analyst on a project. Which of the following is a consideration when determining the optimal approach for conducting business analysis activities?",
+    "question": "You are the business analyst on a project. Which of the following is a consideration when determining the optimal approach for conducting business analysis activities?",
     "options": [
       "Size of change.",
       "Number of business areas affected.",
@@ -876,7 +780,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00You are new hire in a financial institution and have been assigned to Operations Release project. You want to reinforce the positive experience and successes of the previous releases, so you seek to review the lessons learned, but there is no documentation. The following would be challenges that may hinder project teams carrying out the lessons learned process. Which one is LEAST likely to be a reason?",
+    "question": "You are new hire in a financial institution and have been assigned to Operations Release project. You want to reinforce the positive experience and successes of the previous releases, so you seek to review the lessons learned, but there is no documentation. The following would be challenges that may hinder project teams carrying out the lessons learned process. Which one is LEAST likely to be a reason?",
     "options": [
       "Honest discussion may not occur if participants try to assign blame during these sessions.",
       "Participants may be reluctant to document and discuss problems.",
@@ -924,7 +828,7 @@
     "ka": "1"
   },
   {
-    "question": "XYZ is a new organization that uses agile methodology. The organization is looking for the best solution to share business analysis information. The stakeholders decide on a whiteboard. Is this a viable solution?",
+    "question": "The organization is looking for the best solution to share business analysis information. The stakeholders decide on a whiteboard. Is this a viable solution?",
     "options": [
       "No; information management tools must enable the reuse of business analysis information.",
       "Yes; a whiteboard is a viable information management tool.",
@@ -936,7 +840,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Incorrect Mark 0.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00Which of the following guidelines/tools is used for improved assessment of stakeholder impact and the development of more effective stakeholder engagement strategies?",
+    "question": "Which of the following guidelines/tools is used for improved assessment of stakeholder impact and the development of more effective stakeholder engagement strategies?",
     "options": [
       "Business policies.",
       "Methodologies and frameworks.",
@@ -996,7 +900,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 Dylan has been contracted as the lead business analyst in a new project. He wants to create an internal stakeholder list. What would be a good starting point?",
+    "question": "Dylan has been contracted as the lead business analyst in a new project. He wants to create an internal stakeholder list. What would be a good starting point?",
     "options": [
       "Project management office.",
       "Existing contracts that may be in place.",
@@ -1008,7 +912,7 @@
     "ka": "1"
   },
   {
-    "question": "Excellent - You passed the exam! Question 1 Incorrect Mark 0.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00When conducting a thorough stakeholder analysis, the following resources may be required to be successful. Which of the following is least likely resource to be used?",
+    "question": "When conducting a thorough stakeholder analysis, the following resources may be required to be successful. Which of the following is least likely resource to be used?",
     "options": [
       "Business analysis performance assessment.",
       "Change strategy.",
@@ -1056,7 +960,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00Which of the following best describes the requirements review process?",
+    "question": "Which of the following best describes the requirements review process?",
     "options": [
       "A formal presentation ending in sign-off by all stakeholders after which no more requirements will be elicited.",
       "A group of impacted stakeholders identify \"must have\" functionality.",
@@ -1104,7 +1008,7 @@
     "ka": "1"
   },
   {
-    "question": "A business analyst wants to assess the business analysis work and plan improvement processes where necessary. What task should be completed before attempting this activity?",
+    "question": "What task should be completed before attempting this activity?",
     "options": [
       "Plan business analysis approach.",
       "Plan business analysis governance.",
@@ -1116,7 +1020,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Incorrect Mark 0.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00A business analyst is defining how decisions about requirements and designs will be made. Which of the following techniques could be used to generate a list of potential approvers?",
+    "question": "Which of the following techniques could be used to generate a list of potential approvers?",
     "options": [
       "Decision modeling.",
       "Document analysis.",
@@ -1152,7 +1056,7 @@
     "ka": "1"
   },
   {
-    "question": "Stakeholders' attitudes can positively or negatively impact a change. It is therefore very important for the business analyst to develop and document a plan on how to effectively engage with each key stakeholder group. Which of the following work products would help document the plans?",
+    "question": "It is therefore very important for the business analyst to develop and document a plan on how to effectively engage with each key stakeholder group. Which of the following work products would help document the plans?",
     "options": [
       "Stakeholder communications plan.",
       "Power/impact grid.",
@@ -1176,7 +1080,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which of the following subsets accurately represent the strategies for risk treatment?",
+    "question": "Which of the following subsets accurately represent the strategies for risk treatment?",
     "options": [
       "Accept, share, mitigate, transfer, exploit.",
       "Accept, increase, share, avoid, transfer, enhance.",
@@ -1236,7 +1140,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 20 Correct Mark 1.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00Which of the following statements accurately describes stakeholders that would be engaged in the plan stakeholder engagement task?",
+    "question": "Which of the following statements accurately describes stakeholders that would be engaged in the plan stakeholder engagement task?",
     "options": [
       "A supplier is a source of internal stakeholder while an end-user is a source of external stakeholder.",
       "A customer is a source of external stakeholder while an end-user is a source of internal stakeholder.",
@@ -1296,7 +1200,7 @@
     "ka": "1"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 Which of the following underlying competencies will help you understand how the people, processes, and technology within an organization interact?",
+    "question": "Which of the following underlying competencies will help you understand how the people, processes, and technology within an organization interact?",
     "options": [
       "Organization Knowledge.",
       "Contextual Thinking.",
@@ -1308,7 +1212,7 @@
     "ka": "1"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Incorrect Mark 0.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00Mind maps can be developed individually or as a collaboration exercise. What would be the MOST likely challenge in developing mind maps as a collaboration exercise?",
+    "question": "Mind maps can be developed individually or as a collaboration exercise. What would be the MOST likely challenge in developing mind maps as a collaboration exercise?",
     "options": [
       "Can be misused as a brainstorming tool, and the related documenting of ideas and creating associations may inhibit idea generation.",
       "A shared understanding of a mind map can be difficult to communicate.",
@@ -1356,7 +1260,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Incorrect Mark 0.00 out of 1.00 Question 7 Incorrect Mark 0.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00You have completed the elicitation activity plan. You have prepared for and conducted a workshop to gather requirements. What is the typical next step that you would follow?",
+    "question": "You have completed the elicitation activity plan. You have prepared for and conducted a workshop to gather requirements. What is the typical next step that you would follow?",
     "options": [
       "Specify and model the requirements.",
       "Confirm your elicitation results and communicate as appropriate.",
@@ -1404,7 +1308,7 @@
     "ka": "2"
   },
   {
-    "question": "A business analyst wants to be sure that all the appropriate kinds of questions are asked during domain expert interviews to define the requirements for a new accounts payable system. Which types of questions will be included?",
+    "question": "Which types of questions will be included?",
     "options": [
       "Open-ended, closed, structured, unstructured.",
       "Open-ended, direct, indirect, closed.",
@@ -1416,7 +1320,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Incorrect Mark 0.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Incorrect Mark 0.00 out of 1.00What is the purpose of survey or questionnaire?",
+    "question": "What is the purpose of survey or questionnaire?",
     "options": [
       "To elicit business analysis information from a group of people.",
       "To help build rapport with the sample group.",
@@ -1476,7 +1380,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Incorrect Mark 0.00 out of 1.00 Question 17 Incorrect Mark 0.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00What is the correct order of the stages of team development?",
+    "question": "What is the correct order of the stages of team development?",
     "options": [
       "Forming, norming, storming, performing, mourning.",
       "Forming, storming, norming, performing, mourning /adjourning.",
@@ -1536,7 +1440,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Incorrect Mark 0.00 out of 1.00 Question 23 Incorrect Mark 0.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00In order to conduct elicitation, what guidelines and tools will you need?",
+    "question": "In order to conduct elicitation, what guidelines and tools will you need?",
     "options": [
       "Elicitation activity plan, existing business analysis information, stakeholder engagement approach, and supporting materials.",
       "Business analysis approach, elicitation activity plan, stakeholder engagement approach, and supporting materials.",
@@ -1596,7 +1500,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 Interviews and interface analysis are techniques used during which task?",
+    "question": "Interviews and interface analysis are techniques used during which task?",
     "options": [
       "Confirm elicitation.",
       "Prepare for elicitation.",
@@ -1608,7 +1512,7 @@
     "ka": "2"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Incorrect Mark 0.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00Before conducting a facilitated workshop, a business analyst determined the objectives of the workshop, considered various elicitation techniques, and identified supporting materials. What activity was the BA performing?",
+    "question": "Before conducting a facilitated workshop, a business analyst determined the objectives of the workshop, considered various elicitation techniques, and identified supporting materials. What activity was the BA performing?",
     "options": [
       "Prepare for elicitation.",
       "Plan business analysis approach.",
@@ -1656,7 +1560,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00Which of the following best represent forms of documentation?",
+    "question": "Which of the following best represent forms of documentation?",
     "options": [
       "Audio recording, virtual whiteboard.",
       "Meeting minutes, videotaping, requirements workshop.",
@@ -1704,7 +1608,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00Which of these facilitation practices is an effective way to deal with most types of difficult people situations?",
+    "question": "Which of these facilitation practices is an effective way to deal with most types of difficult people situations?",
     "options": [
       "Use a \"time out\" and remove the disruptive person from the group.",
       "Create and enforce ground rules dealing with difficult behavior.",
@@ -1764,7 +1668,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 15 Incorrect Mark 0.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00How does the BABOK define a business rule?",
+    "question": "How does the BABOK define a business rule?",
     "options": [
       "A business rule is a specific, testable directive that serves as a criterion for guiding behavior, shaping judgments, or making decisions.",
       "A regulation that an organization must adhere to.",
@@ -1824,7 +1728,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 20 Correct Mark 1.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Incorrect Mark 0.00 out of 1.00 Question 24 Incorrect Mark 0.00 out of 1.00Which of the following serve to shape (govern) day-to-day business activity?",
+    "question": "Which of the following serve to shape (govern) day-to-day business activity?",
     "options": [
       "Organizational culture.",
       "Definitional business rules.",
@@ -1884,7 +1788,7 @@
     "ka": "2"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 Which of the following lists contain the three common types of elicitation?",
+    "question": "Which of the following lists contain the three common types of elicitation?",
     "options": [
       "Collaborative; research; experiments.",
       "Collaborative; document analysis; observation.",
@@ -1896,7 +1800,7 @@
     "ka": "2"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Incorrect Mark 0.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00A requirements management tool may be needed to trace large numbers of requirements. What is this tool called?",
+    "question": "What is this tool called?",
     "options": [
       "Traceability and relationship management system.",
       "Requirements organizational system.",
@@ -1944,7 +1848,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00When requirements require a change, what are the key areas of impact that must be considered during the analysis of the requested change?",
+    "question": "When requirements require a change, what are the key areas of impact that must be considered during the analysis of the requested change?",
     "options": [
       "Benefit, cost, impact, schedule, and urgency.",
       "Change control, high level estimate, and Change Board approval.",
@@ -2004,7 +1908,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 10 Incorrect Mark 0.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Incorrect Mark 0.00 out of 1.00Jesse is a business analyst in an agile environment. The developer has raised issues with the proposed solution, stating there may be a risk that the solution is not technically feasible. Jesse advises the stakeholders to prioritize the requirements and put the riskiest ones at the top of the list. What is the rationale behind Jesse's guidance?",
+    "question": "Jesse is a business analyst in an agile environment. The developer has raised issues with the proposed solution, stating there may be a risk that the solution is not technically feasible. Jesse advises the stakeholders to prioritize the requirements and put the riskiest ones at the top of the list. What is the rationale behind Jesse's guidance?",
     "options": [
       "To implement a proof of concept to ensure the solution is technically feasible.",
       "To ensure adequate time to fix the problem should it occur.",
@@ -2064,7 +1968,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Incorrect Mark 0.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00To maintain stakeholder support for the solution, consensus among stakeholders is usually sought prior to requesting approval of requirements. Which of the following stakeholders may play an active role in reviewing and approving requirements and designs to ensure needs are met?",
+    "question": "To maintain stakeholder support for the solution, consensus among stakeholders is usually sought prior to requesting approval of requirements. Which of the following stakeholders may play an active role in reviewing and approving requirements and designs to ensure needs are met?",
     "options": [
       "Tester.",
       "Consultant.",
@@ -2112,7 +2016,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 19 Correct Mark 1.00 out of 1.00 Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00Requirements management technologies provide functionality that can assist the business analyst in managing requirements. What functionality might be included in a requirements management system?",
+    "question": "Requirements management technologies provide functionality that can assist the business analyst in managing requirements. What functionality might be included in a requirements management system?",
     "options": [
       "Creation of models, executables, and traceability of visual models to business rules and textual requirements.",
       "Tracking requirements risk, conflicts, issues, and defect tracking.",
@@ -2172,7 +2076,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 24 Correct Mark 1.00 out of 1.00 Question 25 Incorrect Mark 0.00 out of 1.00In her last job, Gayle knew how everything worked. Her organization had formal and informal standards in place regarding how business analysis should be performed. But after leaving her last job, she just landed a Sr. Business Analyst job with ABC company and to her surprise there are no defined standards in place. Gayle determines that she needs to define a requirements management life cycle approach for the initiative she has been assigned to. Which requirements lifecycle processes should Gayle define?",
+    "question": "In her last job, Gayle knew how everything worked. Her organization had formal and informal standards in place regarding how business analysis should be performed. But after leaving her last job, she just landed a Sr. Business Analyst job with ABC company and to her surprise there are no defined standards in place. Gayle determines that she needs to define a requirements management life cycle approach for the initiative she has been assigned to. Which requirements lifecycle processes should Gayle define?",
     "options": [
       "Gayle should define processes for tracing, prioritizing, assessing changes to, maintaining, and approving requirements.",
       "Gayle should define processes for stakeholder engagement, business analysis governance, and information management.",
@@ -2184,7 +2088,7 @@
     "ka": "3"
   },
   {
-    "question": "The XYZ organization utilizes a change strategy for assessing requirement changes. What is the purpose of the change strategy for assessing requirement changes?",
+    "question": "What is the purpose of the change strategy for assessing requirement changes?",
     "options": [
       "A change strategy provides guidance regarding the change control and decision-making processes.",
       "A change strategy is used to assess the impact of a change on the solution scope.",
@@ -2196,7 +2100,7 @@
     "ka": "3"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Correct Mark 1.00 out of 1.00Megan is the business analyst for an organization and she's coaching Lindsey, a new business analyst, on the importance of identifying and recording key dependencies between requirements. Which one of the following is the primary reason why key dependencies should be identified and recorded?",
+    "question": "Megan is the business analyst for an organization and she's coaching Lindsey, a new business analyst, on the importance of identifying and recording key dependencies between requirements. Which one of the following is the primary reason why key dependencies should be identified and recorded?",
     "options": [
       "To help achieve efficiency by implementing related requirements at the same time.",
       "To identify the relative risk of each requirement.",
@@ -2232,7 +2136,7 @@
     "ka": "3"
   },
   {
-    "question": "A BA has learned that one of the key SMEs has a need to make some changes to the requirements. What are the two key outputs that should be created to reflect whether or not to make the changes?",
+    "question": "Es has a need to make some changes to the requirements. What are the two key outputs that should be created to reflect whether or not to make the changes?",
     "options": [
       "Requirements change assessment and designs change assessment",
       "Requests that go to the change control board and updated requirements",
@@ -2244,7 +2148,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Incorrect Mark 0.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00While assessing a change to a project requirement, John is capturing the impact resolution. What is impact resolution?",
+    "question": "While assessing a change to a project requirement, John is capturing the impact resolution. What is impact resolution?",
     "options": [
       "How all impacts and resolutions resulting from the change analysis are documented and communicated to all stakeholders.",
       "A way to determine the formality of the assessment effort.",
@@ -2292,7 +2196,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Incorrect Mark 0.00 out of 1.00What is the purpose of prioritizing requirements?",
+    "question": "What is the purpose of prioritizing requirements?",
     "options": [
       "To determine which requirements should be completed first.",
       "To ensure requirements align to one another and manage the effects of any proposed change.",
@@ -2352,7 +2256,7 @@
     "ka": "3"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Incorrect Mark 0.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00Traceability helps in requirements management such as risk, time, change, and scope management. It is also used to detect what?",
+    "question": "Traceability helps in requirements management such as risk, time, change, and scope management. It is also used to detect what?",
     "options": [
       "Missing stakeholder.",
       "Missing functionality.",
@@ -2364,7 +2268,7 @@
     "ka": "3"
   },
   {
-    "question": "A business analyst manage and maintain requirements and design information throughout the requirements life cycle. Where does the requirements life cycle begin and end?",
+    "question": "Where does the requirements life cycle begin and end?",
     "options": [
       "It begins with project initiation and end when the project is closed out.",
       "It begins with the representation of a business need as a requirements and ends when the solution is retired.",
@@ -2400,43 +2304,7 @@
     "ka": "3"
   },
   {
-    "question": "Requirements management technologies provide functionality that can assist the business analyst in managing requirements. What functionality might be included in a requirements management system?",
-    "options": [
-      "Requirements workflow, traceability, and configuration management.",
-      "Creation of models, executables, and traceability of visual models to business rules and textual requirements.",
-      "Baselining, approvals and sign-off, quality control, and implementation status.",
-      "Tracking requirements risk, conflicts, issues, and defect tracking."
-    ],
-    "correct": "Requirements workflow, traceability, and configuration management.",
-    "id": "Q217",
-    "ka": "3"
-  },
-  {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00The XYZ organization utilizes a change strategy for assessing requirement changes. What is the purpose of the change strategy for assessing requirement changes?",
-    "options": [
-      "A change strategy provides guidance regarding the change control and decision-making processes.",
-      "A change strategy is used to assess the impact of a change on the solution scope.",
-      "A change strategy describes legislative rules or regulations that must be followed.",
-      "A change strategy describes the purpose and direction for changes, establishes the context for change, and identifies the critical components for change."
-    ],
-    "correct": "A change strategy describes the purpose and direction for changes, establishes the context for change, and identifies the critical components for change.",
-    "id": "Q218",
-    "ka": "3"
-  },
-  {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 A requirements management tool may be needed to trace large numbers of requirements. What is this tool called?",
-    "options": [
-      "Requirements management repository.",
-      "Requirements organizational system.",
-      "Traceability and relationship management system.",
-      "Change management system."
-    ],
-    "correct": "Requirements management repository.",
-    "id": "Q223",
-    "ka": "3"
-  },
-  {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Incorrect Mark 0.00 out of 1.00 Question 3 Incorrect Mark 0.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00An organization seeks to increase employee satisfaction within the next year. What is this an example of?",
+    "question": "An organization seeks to increase employee satisfaction within the next year. What is this an example of?",
     "options": [
       "Potential value.",
       "Business requirement.",
@@ -2484,7 +2352,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00A growing financial institution is seeking innovative and state-of-the-art solutions that will produce sustainable competitive advantage over its competitors and provide customers with a legendary experience. Which technique is the institution LEAST likely to use in understanding the product that would serve this purpose?",
+    "question": "Which technique is the institution LEAST likely to use in understanding the product that would serve this purpose?",
     "options": [
       "Lessons learned.",
       "Benchmarking and market analysis.",
@@ -2544,7 +2412,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00ROI is a key component of any form of financial analysis contained within a business case. What does it stand for?",
+    "question": "What does it stand for?",
     "options": [
       "Return on information.",
       "Return on interest.",
@@ -2604,7 +2472,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 15 Incorrect Mark 0.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which of the following statements best describes the role of the Domain SME in defining the change strategy?",
+    "question": "Which of the following statements best describes the role of the Domain SME in defining the change strategy?",
     "options": [
       "Approves the business case.",
       "Provides time estimates to the BA for input into the overall project budget.",
@@ -2664,7 +2532,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Incorrect Mark 0.00 out of 1.00 Question 24 Incorrect Mark 0.00 out of 1.00Joy is a business analyst and is working with her project manager on a project to automate a manual process. They are working together on a work breakdown structure (WBS) to break down which type of scope?",
+    "question": "Joy is a business analyst and is working with her project manager on a project to automate a manual process. They are working together on a work breakdown structure (WBS) to break down which type of scope?",
     "options": [
       "Solution scope.",
       "Project scope.",
@@ -2724,7 +2592,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 Which of the following accurately describes the difference between business knowledge and industry knowledge?",
+    "question": "Which of the following accurately describes the difference between business knowledge and industry knowledge?",
     "options": [
       "Business Knowledge requires an understanding of fundamental business principles while Industry Knowledge requires an understanding of the market context surrounding the business. analysis work.",
       "Business Knowledge and Industry Knowledge are fundamentally the same.",
@@ -2736,7 +2604,7 @@
     "ka": "4"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Incorrect Mark 0.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00Peggy is applying her findings of the gap analysis to the solution scope and change strategy. What should she keep in mind during this exercise?",
+    "question": "Peggy is applying her findings of the gap analysis to the solution scope and change strategy. What should she keep in mind during this exercise?",
     "options": [
       "That the gap analysis findings may have to be allocated to various releases defined in the project scope.",
       "The findings must be applied to both the transition and future states.",
@@ -2784,7 +2652,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Incorrect Mark 0.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00Which of the following are effective measures of industry knowledge?",
+    "question": "Which of the following are effective measures of industry knowledge?",
     "options": [
       "Having knowledge of major competitors and partners.",
       "Understanding of the terminology or jargon used in the organization.",
@@ -2844,7 +2712,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 10 Incorrect Mark 0.00 out of 1.00 Question 11 Incorrect Mark 0.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00As a business analyst consultant, a client has approached you with a business idea to take advantage of a new opportunity. You are to carry out a feasibility study to determine the viability of the idea. What technique would you LEAST use to gather background information?",
+    "question": "As a business analyst consultant, a client has approached you with a business idea to take advantage of a new opportunity. You are to carry out a feasibility study to determine the viability of the idea. What technique would you LEAST use to gather background information?",
     "options": [
       "Brainstorming.",
       "Focus groups.",
@@ -2856,7 +2724,7 @@
     "ka": "4"
   },
   {
-    "question": "A senior business analyst didn't have a complete understanding of the state of an organization's capabilities internally and where they stood in the marketplace. Which technique should the BA utilize to quickly gain a more complete perspective about the company?",
+    "question": "Which technique should the BA utilize to quickly gain a more complete perspective about the company?",
     "options": [
       "Business model canvas.",
       "Business capability analysis.",
@@ -2868,7 +2736,7 @@
     "ka": "4"
   },
   {
-    "question": "A decision is the act of choosing a single course of action from several uncertain outcomes with different values. The outcome value may take different forms depending on the domain, but commonly include the following outcomes. Which one is the LEAST likely outcome?",
+    "question": "The outcome value may take different forms depending on the domain, but commonly include the following outcomes. Which one is the LEAST likely outcome?",
     "options": [
       "Scoring.",
       "Relative ranking.",
@@ -2892,7 +2760,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 15 Incorrect Mark 0.00 out of 1.00 Question 16 Incorrect Mark 0.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00Which of the following is NOT true about the value of a balanced scorecard?",
+    "question": "Which of the following is NOT true about the value of a balanced scorecard?",
     "options": [
       "The balanced scorecard underpins the strategic plan.",
       "A balanced scorecard focuses on the executive performance of the organization.",
@@ -2904,7 +2772,7 @@
     "ka": "4"
   },
   {
-    "question": "A business case identifies and assesses alternative solutions. Each alternative solution considered should be assessed in terms of which of the following?",
+    "question": "Each alternative solution considered should be assessed in terms of which of the following?",
     "options": [
       "Benefits, feasibility, assumptions, risks, constraints, financial analysis and value assessment.",
       "Scope, feasibility, assumptions, risks, constraints, financial analysis and value assessment.",
@@ -2916,199 +2784,7 @@
     "ka": "4"
   },
   {
-    "question": "Question 20 Correct Mark 1.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00Business capability analysis provides a framework for scoping and planning by generating a shared understanding of outcomes, identifying alignment with strategy, and providing a scope and prioritization filter. If a new business analyst wanted to use this technique, how would they start?",
-    "options": [
-      "Identify the deliverables and brainstorm the activities required to produce the deliverables.",
-      "Identify personnel who will participate in its creation.",
-      "Identify the organization's capabilities so they can be organized and documented.",
-      "Get organized by using a RACI matrix."
-    ],
-    "correct": "Identify personnel who will participate in its creation.",
-    "id": "Q267",
-    "ka": "4"
-  },
-  {
-    "question": "Which of the following statements best describes the role of the Domain SME in defining the change strategy?",
-    "options": [
-      "Approves the business case.",
-      "Provides time estimates to the BA for input into the overall project budget.",
-      "Measures the business analysis performance.",
-      "Develops the financial analysis."
-    ],
-    "correct": "Develops the financial analysis.",
-    "id": "Q271",
-    "ka": "4"
-  },
-  {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 Joy is a business analyst and is working with her project manager on a project to automate a manual process. They are working together on a work breakdown structure (WBS) to break down which type of scope?",
-    "options": [
-      "Process scope.",
-      "Product scope.",
-      "Project scope.",
-      "Solution scope."
-    ],
-    "correct": "Project scope.",
-    "id": "Q272",
-    "ka": "4"
-  },
-  {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00Which techniques might you use during the Assess Risks task?",
-    "options": [
-      "Brainstorming; root cause analysis; variance analysis.",
-      "Brainstorming; financial analysis; lessons learned.",
-      "Brainstorming; functional decomposition; root cause analysis.",
-      "Brainstorming; benchmarking; lessons learned."
-    ],
-    "correct": "Brainstorming; financial analysis; lessons learned.",
-    "id": "Q273",
-    "ka": "4"
-  },
-  {
-    "question": "Which of the following is NOT true about the value of a balanced scorecard?",
-    "options": [
-      "The balanced scorecard underpins the strategic plan.",
-      "A balanced scorecard focuses on the executive performance of the organization.",
-      "A balanced scorecard can be used at any level within an organization.",
-      "A balanced scorecard contains four dimensions: learning & growth, business process, customer, and financial."
-    ],
-    "correct": "A balanced scorecard focuses on the executive performance of the organization.",
-    "id": "Q274",
-    "ka": "4"
-  },
-  {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Incorrect Mark 0.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00When analyzing the current state, business analysts should identify external influences that might be acting as constraints, dependencies, or drivers. Which of the following does NOT represent an external influence?",
-    "options": [
-      "Competitors.",
-      "Microeconomic factors.",
-      "Suppliers.",
-      "Customers."
-    ],
-    "correct": "Microeconomic factors.",
-    "id": "Q277",
-    "ka": "4"
-  },
-  {
-    "question": "Which of the following accurately describes the difference between business knowledge and industry knowledge?",
-    "options": [
-      "Industry Knowledge is one component of Business Knowledge.",
-      "Business Knowledge and Industry Knowledge are fundamentally the same.",
-      "Business Knowledge is one component of Industry Knowledge.",
-      "Business Knowledge requires an understanding of fundamental business principles while Industry Knowledge requires an understanding of the market context surrounding the business. analysis work."
-    ],
-    "correct": "Industry Knowledge is one component of Business Knowledge.",
-    "id": "Q279",
-    "ka": "4"
-  },
-  {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00If you are able to reduce stakeholder resistance to needed changes and are able to articulate a clear and motivating vision of a necessary future state, you are exhibiting which competency?",
-    "options": [
-      "Teamwork.",
-      "Facilitation and Negotiation.",
-      "Motivation and Inspiration.",
-      "Leadership and Influencing."
-    ],
-    "correct": "Leadership and Influencing.",
-    "id": "Q282",
-    "ka": "4"
-  },
-  {
-    "question": "A growing financial institution is seeking innovative and state-of-the-art solutions that will produce sustainable competitive advantage over its competitors and provide customers with a legendary experience. Which technique is the institution LEAST likely to use in understanding the product that would serve this purpose?",
-    "options": [
-      "Lessons learned.",
-      "Document analysis.",
-      "Benchmarking and market analysis.",
-      "Brainstorming."
-    ],
-    "correct": "Benchmarking and market analysis.",
-    "id": "Q285",
-    "ka": "4"
-  },
-  {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Incorrect Mark 0.00 out of 1.00 Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Correct Mark 1.00 out of 1.00Which of the following is the best example of a business benefit in a business case?",
-    "options": [
-      "Time saved by reducing errors when entering new claims.",
-      "Improved usability of the claims entry application.",
-      "Increased morale across the claims division.",
-      "Increased confidence that claims are accurately entered."
-    ],
-    "correct": "Time saved by reducing errors when entering new claims.",
-    "id": "Q287",
-    "ka": "4"
-  },
-  {
-    "question": "Peggy is applying her findings of the gap analysis to the solution scope and change strategy. What should she keep in mind during this exercise?",
-    "options": [
-      "That the gap analysis findings may have to be allocated to various releases defined in the project scope.",
-      "That the same techniques should be used to describe the current and future states to simplify the comparison.",
-      "The findings must be applied to both the transition and future states.",
-      "The most timely way to acquire new capabilities so the business can realize value as quickly as possible."
-    ],
-    "correct": "The findings must be applied to both the transition and future states.",
-    "id": "Q288",
-    "ka": "4"
-  },
-  {
-    "question": "An organization seeks to increase employee satisfaction within the next year. What is this an example of?",
-    "options": [
-      "Business goal.",
-      "Business objective.",
-      "Business requirement.",
-      "Potential value."
-    ],
-    "correct": "Business goal.",
-    "id": "Q289",
-    "ka": "4"
-  },
-  {
-    "question": "ROI is a key component of any form of financial analysis contained within a business case. What does it stand for?",
-    "options": [
-      "Return on investment.",
-      "Return on interest.",
-      "Return on intelligence.",
-      "Return on information."
-    ],
-    "correct": "Return on investment.",
-    "id": "Q291",
-    "ka": "4"
-  },
-  {
-    "question": "Question 20 Correct Mark 1.00 out of 1.00 Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00As a business analyst consultant, a client has approached you with a business idea to take advantage of a new opportunity. You are to carry out a feasibility study to determine the viability of the idea. What technique would you LEAST use to gather background information?",
-    "options": [
-      "Interviews.",
-      "Focus groups.",
-      "Brainstorming.",
-      "Document Analysis."
-    ],
-    "correct": "Document Analysis.",
-    "id": "Q292",
-    "ka": "4"
-  },
-  {
-    "question": "Which of the following are effective measures of industry knowledge?",
-    "options": [
-      "Having knowledge of major competitors and partners.",
-      "Knowledge of and ability to use office productivity tools and technology prescribed by the organization.",
-      "Understanding of the terminology or jargon used in the organization.",
-      "Understanding of how additional capabilities that are present, but not currently used, can be deployed to provide value."
-    ],
-    "correct": "Having knowledge of major competitors and partners.",
-    "id": "Q294",
-    "ka": "4"
-  },
-  {
-    "question": "Question 25 Correct Mark 1.00 out of 1.00 As part of identifying and understanding an organization's business rules, Dakota has created and plans to present a class diagram to business stakeholders to validate her findings. She received significant pushback from the stakeholders saying the model was \"too technical.\" What could Dakota create that might be more business-friendly?",
-    "options": [
-      "A PowerPoint presentation bulleting the business rules.",
-      "A state diagram.",
-      "Concept model.",
-      "Data model."
-    ],
-    "correct": "Concept model.",
-    "id": "Q297",
-    "ka": "4"
-  },
-  {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Incorrect Mark 0.00 out of 1.00Which of the following statements is TRUE about specifying and modeling requirements?",
+    "question": "Which of the following statements is TRUE about specifying and modeling requirements?",
     "options": [
       "Only Stakeholder requirements and Solution requirements can be specified at the same time.",
       "Transition requirements are always specified and modeled last.",
@@ -3144,7 +2820,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 4 Incorrect Mark 0.00 out of 1.00 Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00Julian is a BA working on a project to create a new subscription management system for Nord Oest Magazines. The team has developed the data and navigation to handle the various entities and states in the diagrams below. The application can accept new and trial subscriptions, process payments, and inactivate subscriptions. During the current iteration of the effort, Julian is sensing that the team is missing some key requirements. Which state is Julian missing in the models for this situation?",
+    "question": "Julian is a BA working on a project to create a new subscription management system for Nord Oest Magazines. The team has developed the data and navigation to handle the various entities and states in the diagrams below. The application can accept new and trial subscriptions, process payments, and inactivate subscriptions. During the current iteration of the effort, Julian is sensing that the team is missing some key requirements. Which state is Julian missing in the models for this situation?",
     "options": [
       "Rejected Subscription, because of a payment not being approved.",
       "Cancelled Subscription, which is a valid state for any subscription.",
@@ -3180,7 +2856,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 7 Incorrect Mark 0.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00 Question 9 Incorrect Mark 0.00 out of 1.00 Question 10 Correct Mark 1.00 out of 1.00Kevin wants to model the 'why' of a change. Which techniques would he use to accomplish this task?",
+    "question": "Kevin wants to model the 'why' of a change. Which techniques would he use to accomplish this task?",
     "options": [
       "Stakeholder list, map, or Personas.",
       "Process modeling.",
@@ -3228,7 +2904,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 11 Correct Mark 1.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Incorrect Mark 0.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00 Question 15 Incorrect Mark 0.00 out of 1.00This model represents \"a sequence of actions, events, or a course that may be taken.\" Which requirements model category is represented by the above statement?",
+    "question": "This model represents \"a sequence of actions, events, or a course that may be taken.\" Which requirements model category is represented by the above statement?",
     "options": [
       "People and Roles.",
       "Activity Flow.",
@@ -3264,7 +2940,7 @@
     "ka": "5"
   },
   {
-    "question": "Anna, a junior business analyst, is seeking your advice on how many models she should use to best meet stakeholders needs in a given context. What would you advice her?",
+    "question": "What would you advice her?",
     "options": [
       "Using more than one model would create confusion and so should only use one to avoid confusing the stakeholders.",
       "Each modeling technique has strengths and weaknesses and provides unique insights into the business domain and so using several of them would complement one another.",
@@ -3288,7 +2964,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 16 Correct Mark 1.00 out of 1.00 Question 17 Incorrect Mark 0.00 out of 1.00 Question 18 Incorrect Mark 0.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00 Question 20 Incorrect Mark 0.00 out of 1.00What are the inputs for the verify requirement task?",
+    "question": "What are the inputs for the verify requirement task?",
     "options": [
       "Requirements (validated).",
       "Requirements in transition.",
@@ -3348,7 +3024,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Incorrect Mark 0.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00 Question 25 Correct Mark 1.00 out of 1.00\"Atomic\" is a characteristic of requirements and/or design quality. What does it mean?",
+    "question": "\"Atomic\" is a characteristic of requirements and/or design quality. What does it mean?",
     "options": [
       "It contains no extraneous or unnecessary content.",
       "It is small; atom-like.",
@@ -3408,7 +3084,7 @@
     "ka": "5"
   },
   {
-    "question": "Excellent - You passed the exam. Question 1 Incorrect Mark 0.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00In order to validate requirements, you must first do what?",
+    "question": "In order to validate requirements, you must first do what?",
     "options": [
       "Verify requirements.",
       "Specify and model requirements.",
@@ -3456,7 +3132,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 5 Correct Mark 1.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Incorrect Mark 0.00 out of 1.00What is business model canvas?",
+    "question": "What is business model canvas?",
     "options": [
       "A technique that describes the rationale for requirements.",
       "A business modeling tool for drawing pictures.",
@@ -3504,7 +3180,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 9 Correct Mark 1.00 out of 1.00 Question 10 Correct Mark 1.00 out of 1.00 Question 11 Correct Mark 1.00 out of 1.00 Question 12 Incorrect Mark 0.00 out of 1.00You are assigned to a project to help re-engineer a bank's statement processing. Another team member showed you this diagram of what he had modeled. He said the scope of the project is concentrated around the items shown. However, you are not familiar with this type of diagram. A different team member questions the Post Transaction and Report Transaction attributes in the Transaction box. What is the correct response?",
+    "question": "You are assigned to a project to help re-engineer a bank's statement processing. Another team member showed you this diagram of what he had modeled. He said the scope of the project is concentrated around the items shown. However, you are not familiar with this type of diagram. A different team member questions the Post Transaction and Report Transaction attributes in the Transaction box. What is the correct response?",
     "options": [
       "The other teammate is correct and the two items are probably misnamed attributes.",
       "The other teammate is incorrect because names below the line on a class diagram represent foreign keys.",
@@ -3552,7 +3228,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00 Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00Clark is identifying potential benefits of the requirements in a collaborative manner. What is he doing?",
+    "question": "Clark is identifying potential benefits of the requirements in a collaborative manner. What is he doing?",
     "options": [
       "Interviews.",
       "Brainstorming.",
@@ -3564,7 +3240,7 @@
     "ka": "5"
   },
   {
-    "question": "A BA assigned to a project to develop a new Order Entry system has discovered various rules and requirements related to the data. The rules are recorded in the following Entity-Relationship Diagram. For the above Scenario, please answer question 2 of 2 below: A senior buyer who is one of the domain SMEs on the project is interested in knowing about product purchases by customer. Which of the following statements is the most correct?",
+    "question": "Entry system has discovered various rules and requirements related to the data. The rules are recorded in the following Entity-Relationship Diagram. For the above Scenario, please answer question 2 of 2 below: A senior buyer who is one of the domain SMEs on the project is interested in knowing about product purchases by customer. Which of the following statements is the most correct?",
     "options": [
       "Products can only be traced back to the customers who order them by working through the Order Items and Orders.",
       "There is no way to track which products were ordered by which customers because of the long \"chain\" of entities from Product to Customer.",
@@ -3588,7 +3264,7 @@
     "ka": "5"
   },
   {
-    "question": "A BA assigned to a project to develop a new Order Entry system has discovered various rules and requirements related to the data. The rules are recorded in the following Entity-Relationship Diagram. The diagram indicates which of the following business rules:",
+    "question": "Entry system has discovered various rules and requirements related to the data. The rules are recorded in the following Entity-Relationship Diagram. The diagram indicates which of the following business rules:",
     "options": [
       "Each Order contains any number of Items. But without changing the Checkout System, we are limited to a maximum of 99 items on an order.",
       "Each Order contains any number of Items without an upper limit.",
@@ -3600,7 +3276,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 17 Correct Mark 1.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00 Question 20 Correct Mark 1.00 out of 1.00On a project a business analyst makes sure that requirements models have met the necessary standard of quality so that they can be used effectively to guide further work. What has the business analyst been doing?",
+    "question": "On a project a business analyst makes sure that requirements models have met the necessary standard of quality so that they can be used effectively to guide further work. What has the business analyst been doing?",
     "options": [
       "Verifying the requirement.",
       "Specifying and modeling the requirement.",
@@ -3648,7 +3324,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 21 Correct Mark 1.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00You are assigned to a project to help re-engineer a bank's statement processing. Another team member showed you this diagram of what he had modeled. He said the scope of the project is concentrated around the items shown. However, you are not familiar with this type of diagram. For the above Scenario, please answer question 2 of 4 below: The business expert assigned to the project tells you that an account may be reported on more than one statement. Does the model correctly depict that and why?",
+    "question": "You are assigned to a project to help re-engineer a bank's statement processing. Another team member showed you this diagram of what he had modeled. He said the scope of the project is concentrated around the items shown. However, you are not familiar with this type of diagram. For the above Scenario, please answer question 2 of 4 below: The business expert assigned to the project tells you that an account may be reported on more than one statement. Does the model correctly depict that and why?",
     "options": [
       "Yes, because the 0..* into Statement means an account may not be reported.",
       "Yes, because the 0..* into Statement means an account may be reported on zero or many statements.",
@@ -3696,7 +3372,7 @@
     "ka": "5"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 Medix International has hired you to work on a project to choose an Electronic Health Record (EHR) system. You are preparing an artifact to define measures of value attributes to be used for assessing and comparing solutions and alternative designs. Which of the following is NOT a consideration in creating this artifact?",
+    "question": "International has hired you to work on a project to choose an Electronic Health Record (EHR) system. You are preparing an artifact to define measures of value attributes to be used for assessing and comparing solutions and alternative designs. Which of the following is NOT a consideration in creating this artifact?",
     "options": [
       "Testability.",
       "Value proposition.",
@@ -3708,7 +3384,7 @@
     "ka": "5"
   },
   {
-    "question": "You did not pass the exam. Question 1 Correct Mark 1.00 out of 1.00 Question 2 Correct Mark 1.00 out of 1.00 Question 3 Correct Mark 1.00 out of 1.00 Question 4 Incorrect Mark 0.00 out of 1.00Which task of solution evaluation is responsible for identifying the root causes for under-performing and ineffective solutions and solution components.",
+    "question": "Which task of solution evaluation is responsible for identifying the root causes for under-performing and ineffective solutions and solution components.",
     "options": [
       "Measure solution performance.",
       "Asses enterprise limitations.",
@@ -3756,7 +3432,7 @@
     "ka": "6"
   },
   {
-    "question": "Question 5 Incorrect Mark 0.00 out of 1.00 Question 6 Correct Mark 1.00 out of 1.00 Question 7 Correct Mark 1.00 out of 1.00 Question 8 Correct Mark 1.00 out of 1.00 Question 9 Correct Mark 1.00 out of 1.00Mae is in the process of planning how to assess the solution to determine if it is meeting objectives. Which of the following techniques would help her?",
+    "question": "Mae is in the process of planning how to assess the solution to determine if it is meeting objectives. Which of the following techniques would help her?",
     "options": [
       "Evaluation.",
       "Metrics and key performance indicators (KPIs).",
@@ -3792,7 +3468,7 @@
     "ka": "6"
   },
   {
-    "question": "Sally, the resident BA, has just presented the current business decisions and the changes required to achieve the potential value of the change to an existing ineffective solution. Which technique is Sally deploying to achieve her desired outcome?",
+    "question": "Which technique is Sally deploying to achieve her desired outcome?",
     "options": [
       "Interviews.",
       "Lessons learned.",
@@ -3816,7 +3492,7 @@
     "ka": "6"
   },
   {
-    "question": "Question 10 Correct Mark 1.00 out of 1.00 Question 11 Incorrect Mark 0.00 out of 1.00 Question 12 Correct Mark 1.00 out of 1.00 Question 13 Correct Mark 1.00 out of 1.00 Question 14 Correct Mark 1.00 out of 1.00Why is it important to review lessons learned?",
+    "question": "Why is it important to review lessons learned?",
     "options": [
       "To identify stakeholders and their influences in order to manage them.",
       "Assists in building team morale after a difficult period.",
@@ -3852,7 +3528,7 @@
     "ka": "6"
   },
   {
-    "question": "A business analyst is conducting analysis to understand the factors that create differences between potential value and actual value of a solution, and to recommend a course of action to align them. What would the result of her efforts generate?",
+    "question": "What would the result of her efforts generate?",
     "options": [
       "Enterprise limitations.",
       "Recommended actions to increase solution value.",
@@ -3876,7 +3552,7 @@
     "ka": "6"
   },
   {
-    "question": "Question 15 Correct Mark 1.00 out of 1.00 Question 16 Correct Mark 1.00 out of 1.00 Question 17 Incorrect Mark 0.00 out of 1.00 Question 18 Correct Mark 1.00 out of 1.00 Question 19 Incorrect Mark 0.00 out of 1.00What are the guidelines and tools that are used to support analyzing performance measures?",
+    "question": "What are the guidelines and tools that are used to support analyzing performance measures?",
     "options": [
       "Change strategy, future state description, risk analysis results, and solution scope.",
       "Solution performance analysis.",
@@ -3936,7 +3612,7 @@
     "ka": "6"
   },
   {
-    "question": "Question 20 Incorrect Mark 0.00 out of 1.00 Question 21 Incorrect Mark 0.00 out of 1.00 Question 22 Correct Mark 1.00 out of 1.00 Question 23 Correct Mark 1.00 out of 1.00 Question 24 Correct Mark 1.00 out of 1.00Lucas is a BA who is assessing a seemingly under-performing solution. What sorts of things can Lucas do to gain a thorough understanding of the potential value associated with the solution?",
+    "question": "Lucas is a BA who is assessing a seemingly under-performing solution. What sorts of things can Lucas do to gain a thorough understanding of the potential value associated with the solution?",
     "options": [
       "Lucas can assess the solution within the context of the enterprise's goals and objectives.",
       "Lucas can perform an integrated evaluation by assessing the solution within the context of other key performance indicators.",
@@ -3984,7 +3660,7 @@
     "ka": "6"
   },
   {
-    "question": "'The five whys\" is a question-asking process to explore the nature and cause of a problem. Why is the technique called \"the five whys?\"",
+    "question": "The five whys\" is a question-asking process to explore the nature and cause of a problem. Why is the technique called \"the five whys?\"",
     "options": [
       "Because the business analyst has to interview at least five stakeholders.",
       "Because it often takes five times of asking \"why?\" to reach the root cause.",
@@ -3996,7 +3672,7 @@
     "ka": "6"
   },
   {
-    "question": "Question 25 Incorrect Mark 0.00 out of 1.00 A bank recently began offering the ability for customers to take a picture of checks they wish to deposit and securely upload the photos via a smartphone app to complete the deposit. The bank spent millions of dollars to advertise this secure and time-saving feature as they were the first to market. However, six months after launch, less than 1% of the target market is using the feature. What did the bank neglect to take into consideration?",
+    "question": "The bank spent millions of dollars to advertise this secure and time-saving feature as they were the first to market. However, six months after launch, less than 1% of the target market is using the feature. What did the bank neglect to take into consideration?",
     "options": [
       "Enterprise limitations",
       "Solution limitations",
@@ -4006,5 +3682,569 @@
     "correct": "The risk tolerance of stakeholders",
     "id": "Q372",
     "ka": "6"
+  },
+  {
+    "question": "The lead business analyst has assigned you to create a requirements model that would help the project team understand roles, responsibilities, and reporting structures that exist within the organization, and align those structures with the organization's goals. Which of the following is NOT a technique the BA could utilize to accomplish this task?",
+    "options": [
+      "Stakeholder list, map, or personas.",
+      "Organization modeling.",
+      "Organization chart.",
+      "Roles and permissions matrix."
+    ],
+    "correct": "Organization chart.",
+    "id": "Q496",
+    "ka": "1"
+  },
+  {
+    "question": "Which of the following statements accurately describes stakeholder attitudes?",
+    "options": [
+      "Stakeholder attitudes are identified within the stakeholder engagement element.",
+      "Stakeholder attitudes typically impact a change negatively.",
+      "Knowing how a stakeholder perceives the initiative enables the business analyst to plan for collaboration and engagement with that stakeholder.",
+      "Business analysts perform stakeholder analysis to identify stakeholders with negative attitudes as they pose a risk to the success of business analysis work."
+    ],
+    "correct": "Knowing how a stakeholder perceives the initiative enables the business analyst to plan for collaboration and engagement with that stakeholder.",
+    "id": "Q497",
+    "ka": "1"
+  },
+  {
+    "question": "You are planning the business analysis approach to use for the current initiative to which you have been assigned. However, engaging stakeholders presents significant challenge - especially when you invite them for meetings. No matter what you do, many don't show up! What would you try next?",
+    "options": [
+      "Reviews.",
+      "Escalation.",
+      "Interviews.",
+      "Complete the planning alone to avoid falling behind schedule."
+    ],
+    "correct": "Interviews.",
+    "id": "Q498",
+    "ka": "1"
+  },
+  {
+    "question": "Techniques provide a means to perform business analysis tasks. In order to plan and monitor business analysis work, business analysts use which of the following techniques in all stated tasks?",
+    "options": [
+      "Brainstorming, interviews, process modeling, workshops.",
+      "Interviews, document analysis, lessons learned, process modeling.",
+      "Item tracking, lessons learned, process modeling, reviews.",
+      "Lessons learned, process modeling, workshops, document analysis."
+    ],
+    "correct": "Brainstorming, interviews, process modeling, workshops.",
+    "id": "Q499",
+    "ka": "1"
+  },
+  {
+    "question": "Sheryl is a BA who is finding it difficult to determine how to effectively communicate and collaborate given the diversity of each stakeholder group. What task will Sheryl need to complete?",
+    "options": [
+      "Conduct workshops to elicit stakeholder communication requirements.",
+      "Plan stakeholder engagement.",
+      "Plan business analysis approach.",
+      "Perform stakeholder analysis."
+    ],
+    "correct": "Plan stakeholder engagement.",
+    "id": "Q500",
+    "ka": "1"
+  },
+  {
+    "question": "When conducting a thorough stakeholder analysis, the following resources may be required to be successful. Which of the following is least likely resource to be used?",
+    "options": [
+      "Business analysis performance assessment.",
+      "Change strategy.",
+      "Current state description.",
+      "Business policies."
+    ],
+    "correct": "Business policies.",
+    "id": "Q507",
+    "ka": "1"
+  },
+  {
+    "question": "You are in the process of assessing source documents that would be helpful in gathering background information, in order to understand the context of a business need. Which of the following would you NOT consider?",
+    "options": [
+      "Whether or not the content is understandable and can be easily conveyed to stakeholders as needed.",
+      "Whether or not the source's content is relevant, current, genuine, and credible.",
+      "The definition of both the data to be mined and the data clusters that provide items grouped by logical relationships.",
+      "Whether or not to conduct a detailed review of each document's content and recording relevant notes associated with each topic."
+    ],
+    "correct": "Whether or not to conduct a detailed review of each document's content and recording relevant notes associated with each topic.",
+    "id": "Q571",
+    "ka": "2"
+  },
+  {
+    "question": "How is mind mapping utilized in the prepare for elicitation task?",
+    "options": [
+      "Used by the BA to identify which sources of business analysis information to consult.",
+      "Used to estimate the time and cost of business analysis tasks associated with planned elicitation events.",
+      "Mind mapping is not a suggested tool for this task.",
+      "Used by the BA to identify which sources of business analysis information to consult and which elicitation techniques might be most effective."
+    ],
+    "correct": "Used by the BA to identify which sources of business analysis information to consult and which elicitation techniques might be most effective.",
+    "id": "Q572",
+    "ka": "2"
+  },
+  {
+    "question": "You are reviewing several documents in preparation for eliciting requirements. One document describes the rationale for and the benefits of the solution from the business point of view. What document is this?",
+    "options": [
+      "Project charter.",
+      "Business case.",
+      "Feasibility study.",
+      "Vision statement."
+    ],
+    "correct": "Business case.",
+    "id": "Q573",
+    "ka": "2"
+  },
+  {
+    "question": "How would the core concept of \"stakeholder\" be applied to the elicitation and collaboration knowledge area?",
+    "options": [
+      "The BA acknowledges that all stakeholders may participate in different roles and at different times during a change and plans accordingly.",
+      "The BA communicates with various stakeholders in accordance with their preferences.",
+      "The BA analyzes stakeholders to understand their preferences.",
+      "The BA identifies stakeholders."
+    ],
+    "correct": "The BA acknowledges that all stakeholders may participate in different roles and at different times during a change and plans accordingly.",
+    "id": "Q574",
+    "ka": "2"
+  },
+  {
+    "question": "Nelson is a business analyst who is preparing for a workshop in which he is planning on using brainstorming as a way to identify solution options. Which of the following lists the steps in the preparation phase of a brainstorming session?",
+    "options": [
+      "Determine the purpose, develop the agenda topics with time limits, determine roles and responsibilities, invite participants.",
+      "Define the area of interest, determine time limit, identify participants, and establish evaluation criteria.",
+      "Determine the objective, develop the agenda topics with time limits, invite participants, and schedule the meeting facility.",
+      "Determine the purpose, develop the agenda, invite participants, and schedule the meeting facility."
+    ],
+    "correct": "Define the area of interest, determine time limit, identify participants, and establish evaluation criteria.",
+    "id": "Q575",
+    "ka": "2"
+  },
+  {
+    "question": "Elicitation is used by business analysts to identify and reach agreement on the mutual understanding of all types of business analysis information in support of requirements development. Which of the following are examples of the different categories of requirements that are listed in the BABOK?",
+    "options": [
+      "Business, stakeholder, functional, non-functional, and transition.",
+      "Business, stakeholder, solution requirements, transition, project, and quality.",
+      "Sponsor, stakeholder, solution, transition.",
+      "Optional, important, and critical."
+    ],
+    "correct": "Business, stakeholder, functional, non-functional, and transition.",
+    "id": "Q576",
+    "ka": "2"
+  },
+  {
+    "question": "Which of the following is a focused event that has a facilitator, is attended by key stakeholders and subject matter experts (SMEs) for a concentrated period of time, to achieve a predefined goal?",
+    "options": [
+      "Focus Team.",
+      "Reviews.",
+      "Interviews.",
+      "Workshops."
+    ],
+    "correct": "Workshops.",
+    "id": "Q577",
+    "ka": "2"
+  },
+  {
+    "question": "Richard is struggling with getting the right level of requirements from his stakeholders regarding a manufacturing process due to availability of knowledgeable stakeholders. What technique should Richard possibly try?",
+    "options": [
+      "Process modeling.",
+      "Brainstorming.",
+      "Interviewing.",
+      "Observation."
+    ],
+    "correct": "Observation.",
+    "id": "Q578",
+    "ka": "2"
+  },
+  {
+    "question": "You are the business analyst for your organization and you are preparing to elicit the requirements for a new business opportunity. What is the prerequisite for conducting an elicitation process?",
+    "options": [
+      "You need to determine which elicitation techniques are needed for the requirements gathering technique.",
+      "You need to ensure that all needed resources are organized and scheduled for conducting the elicitation activities.",
+      "You need authority granted to you from the sponsor to utilize resources for the elicit requirements process.",
+      "You need to receive permission from functional management to interview and elicit requirements for the stakeholders."
+    ],
+    "correct": "You need to ensure that all needed resources are organized and scheduled for conducting the elicitation activities.",
+    "id": "Q579",
+    "ka": "2"
+  },
+  {
+    "question": "Which of the following is a common risk a business analyst must continually monitor in relationship to the elicitation and collaboration knowledge area?",
+    "options": [
+      "Stakeholders may be diverted from the project to other work.",
+      "Stakeholders may have conflicting opinions regarding the prioritization of requirements.",
+      "Stakeholders may not understand the models used.",
+      "There may be a delay in approving requirements."
+    ],
+    "correct": "Stakeholders may be diverted from the project to other work.",
+    "id": "Q580",
+    "ka": "2"
+  },
+  {
+    "question": "You are interviewing a manager about some of the business issues she is faced with. It is near the end of the interview. What might you do?",
+    "options": [
+      "Confirm the results of the interview.",
+      "Summarize the session and thank the interviewee for their time.",
+      "Brainstorm next steps.",
+      "Ask the interviewee for areas that may have been overlooked during the session."
+    ],
+    "correct": "Ask the interviewee for areas that may have been overlooked during the session.",
+    "id": "Q581",
+    "ka": "2"
+  },
+  {
+    "question": "Which two elicitation techniques are best for confirming stated requirements and stakeholder concerns?",
+    "options": [
+      "Observation and reviews.",
+      "Interviews and focus groups.",
+      "Workshops and interviews.",
+      "Interviews and observation."
+    ],
+    "correct": "Workshops and interviews.",
+    "id": "Q582",
+    "ka": "2"
+  },
+  {
+    "question": "Communication is the key to becoming an effective business analyst; there are various core competencies that define an effective communicator. Which of the following competencies is NOT included in the communication category in the BABOK?",
+    "options": [
+      "Listening.",
+      "Written.",
+      "Interaction.",
+      "Verbal."
+    ],
+    "correct": "Interaction.",
+    "id": "Q583",
+    "ka": "2"
+  },
+  {
+    "question": "You are assigned to a project to help re-engineer a bank's statement processing. Another team member showed you this diagram of what he had modeled. He said the scope of the project is concentrated around the items shown. However, you are not familiar with this type of diagram. The business expert wants to make sure that statements can be produced at least monthly or quarterly. What do you tell her?",
+    "options": [
+      "A business rule would state the timing of statement production.",
+      "You need to see other documentation to be sure.",
+      "Another type of model would be the one to dictate how often statements are produced.",
+      "There is nothing in the model to limit how often statements are produced."
+    ],
+    "correct": "You need to see other documentation to be sure.",
+    "id": "Q869",
+    "ka": "5"
+  },
+  {
+    "question": "Which of the following best describes some of the characteristics of requirements and designs quality?",
+    "options": [
+      "Atomic, concise, feasible, unambiguous, prioritized.",
+      "Atomic, concise, feasible, unambiguous, estimated.",
+      "Measurable, concise, feasible, unambiguous, prioritized.",
+      "Atomic, concise, feasible, unambiguous, approved."
+    ],
+    "correct": "Atomic, concise, feasible, unambiguous, prioritized.",
+    "id": "Q870",
+    "ka": "5"
+  },
+  {
+    "question": "\"Atomic\" is a characteristic of requirements and/or design quality. What does it mean?",
+    "options": [
+      "It is small; atom-like.",
+      "It contains no extraneous or unnecessary content.",
+      "It is self-contained and capable of being understood independently of other requirements or designs.",
+      "It is at the level that will guide further work."
+    ],
+    "correct": "It is self-contained and capable of being understood independently of other requirements or designs.",
+    "id": "Q871",
+    "ka": "5"
+  },
+  {
+    "question": "In order to validate requirements, you must first do what?",
+    "options": [
+      "Specify and model requirements.",
+      "Confirm requirements.",
+      "Verify requirements.",
+      "Define design options."
+    ],
+    "correct": "Specify and model requirements.",
+    "id": "Q909",
+    "ka": "5"
+  },
+  {
+    "question": "Luis has been asked to complete a post-implementation evaluation of a new, automated system that was recently installed. After reviewing the project and the actual performance statistics, he saw that actual performance was better than the metrics that had been defined, yet there were frequent complaints from end-users and management about its usefulness. His final recommendation was that the system be eliminated. Which of the following might have prompted the recommendation?",
+    "options": [
+      "Although the performance was actually better than the defined performance metrics for the solution, the solution may not have addressed the business need for which the project was undertaken and was redundant.",
+      "Although the performance was actually better than the defined performance metrics for the solution, many of the stakeholders complained about the slow system response time.",
+      "The original cost/benefit analysis completed during project initiation was faulty in that forecasted benefits were inflated.",
+      "Although the performance was actually better than the defined performance metrics for the solution, the end-users complained about the new business process that was put in place in conjunction with the new system."
+    ],
+    "correct": "Although the performance was actually better than the defined performance metrics for the solution, the solution may not have addressed the business need for which the project was undertaken and was redundant.",
+    "id": "Q944",
+    "ka": "6"
+  },
+  {
+    "question": "Susan has just completed reviewing identified problems in a solution component. In completing her review, what goal is Susan looking to achieve?",
+    "options": [
+      "Assess risks that the problems present.",
+      "Determine the impact on the business operations.",
+      "Assess the impact that the problems may have on the operation of the organization or the ability of the solution to deliver its potential value.",
+      "Determine the severity of the problems."
+    ],
+    "correct": "Assess the impact that the problems may have on the operation of the organization or the ability of the solution to deliver its potential value.",
+    "id": "Q945",
+    "ka": "6"
+  },
+  {
+    "question": "Val is a BA who has been asked to evaluate a software solution which supports vital business functions. When the software doesn't perform, employees can't perform! Val discovers after analyzing three months worth of recent data that the software's transacting ability deteriorates noticeably around lunch time and significantly every Thursday about 4 pm. What has Val discovered?",
+    "options": [
+      "A pattern.",
+      "A variance.",
+      "A trend.",
+      "A theme."
+    ],
+    "correct": "A trend.",
+    "id": "Q946",
+    "ka": "6"
+  },
+  {
+    "question": "In order to evaluate solution performance, a BA must have which of the following available?",
+    "options": [
+      "Business objectives and identified defects of the solution.",
+      "Business objectives and designed solution.",
+      "Constructed solution and identified defects.",
+      "A working solution and business objectives."
+    ],
+    "correct": "A working solution and business objectives.",
+    "id": "Q947",
+    "ka": "6"
+  },
+  {
+    "question": "Which task of solution evaluation identifies root causes and describes how enterprise factors limit the solution's value realization?",
+    "options": [
+      "Measure solution performance.",
+      "Analyze potential value and recommend solution.",
+      "Assess solution limitations.",
+      "Assess enterprise limitations."
+    ],
+    "correct": "Assess enterprise limitations.",
+    "id": "Q948",
+    "ka": "6"
+  },
+  {
+    "question": "What are the guidelines and tools that are used for the Recommend Actions to Increase Solution Value task?",
+    "options": [
+      "Business objectives, change strategy, and risk analysis results.",
+      "Current state description and solution scope.",
+      "Decision analysis, organization modelling, and risk analysis and management.",
+      "Business objectives, current state description and solution scope."
+    ],
+    "correct": "Business objectives, current state description and solution scope.",
+    "id": "Q949",
+    "ka": "6"
+  },
+  {
+    "question": "You are a BA trying to understand how the organization's structure will be impacted by a solution. What do you need to assess?",
+    "options": [
+      "Formal and informal relationships.",
+      "Formal reporting structures.",
+      "The organizational hierarchy.",
+      "Alliances and matrix-reporting."
+    ],
+    "correct": "Formal and informal relationships.",
+    "id": "Q950",
+    "ka": "6"
+  },
+  {
+    "question": "Which input describes the value that may be realized by implementing the proposed future state? It can be used as a benchmark against which solution performance can be evaluated.",
+    "options": [
+      "Potential Value.",
+      "Solution performance measures.",
+      "Relationship management.",
+      "Business objectives."
+    ],
+    "correct": "Potential Value.",
+    "id": "Q951",
+    "ka": "6"
+  },
+  {
+    "question": "In order to obtain ISO certification, an organization created a Problem Management team. The team doesn't appear to be fitting in. Which of the following would be helpful regarding the assessment of this solution?",
+    "options": [
+      "Enterprise culture assessment, stakeholder impact analysis, organizational structure changes, operational assessment.",
+      "Enterprise culture assessment, organizational structure changes, operational assessment.",
+      "Organizational structure changes, stakeholder impact analysis, and operational assessment.",
+      "Organizational structure changes and stakeholder impact analysis."
+    ],
+    "correct": "Enterprise culture assessment, stakeholder impact analysis, organizational structure changes, operational assessment.",
+    "id": "Q952",
+    "ka": "6"
+  },
+  {
+    "question": "Which technique is used to ensure that issues identified by solution and enterprise assessments are resolved?",
+    "options": [
+      "Issue tracking.",
+      "Item tracking.",
+      "Risk analysis.",
+      "Problem tracking."
+    ],
+    "correct": "Item tracking.",
+    "id": "Q953",
+    "ka": "6"
+  },
+  {
+    "question": "Jenna is defining performance measures for a solution. The sponsor can define business goals but Jenna is insistent upon understanding business objectives. Why are business objectives that important when defining performance measures?",
+    "options": [
+      "Jenna doesn't need business objectives to define performance measures; business goals will suffice.",
+      "Business objectives are important for a BA to understand so they have context.",
+      "Objectives provide a benchmark against which solution performance can be assessed.",
+      "It is important for the BA to understand what the organization is trying to achieve."
+    ],
+    "correct": "Objectives provide a benchmark against which solution performance can be assessed.",
+    "id": "Q954",
+    "ka": "6"
+  },
+  {
+    "question": "An organization has delayed replacing the operating system for employees' computers for years due to the costs associated with the change. Microsoft stopped supporting the operating system and employee productivity has suffered as repairs are delayed, if they happen at all. A BA recommends that the operating system be retired and replaced with the latest and greatest. Which of the following financial factors carried the most weight in the recommendation?",
+    "options": [
+      "Necessity.",
+      "Ongoing cost vs initial investment.",
+      "Sunk cost.",
+      "Opportunity cost."
+    ],
+    "correct": "Necessity.",
+    "id": "Q955",
+    "ka": "6"
+  },
+  {
+    "question": "For reasons beyond their control, they are not able to carry out a survey of client satisfaction. Therefore, they decide to use the proportion of all contracts renewed as an indicator. What has the company decided to use?",
+    "options": [
+      "Tentative measures.",
+      "Target metrics.",
+      "Reports.",
+      "Proxies."
+    ],
+    "correct": "Proxies.",
+    "id": "Q956",
+    "ka": "6"
+  },
+  {
+    "question": "After a long and challenging project, Roger has to determine if an enterprise is able to adapt to or effectively use the solution. What does Roger need to do in order to accomplish his goal?",
+    "options": [
+      "Assess the enterprise structure.",
+      "Conduct an operational assessment.",
+      "Perform stakeholder impact analysis.",
+      "Conduct a cultural assessment."
+    ],
+    "correct": "Conduct an operational assessment.",
+    "id": "Q957",
+    "ka": "6"
+  },
+  {
+    "question": "What do you think her next steps would be to complete her initial analysis?",
+    "options": [
+      "Her next steps depend entirely upon the purpose for utilizing the tool in the first place.",
+      "Having set context, she should move on to identify strengths and weaknesses.",
+      "Use the captured information as input to a business capability analysis.",
+      "Start over. Strengths and weaknesses should always be identified before opportunities and threats."
+    ],
+    "correct": "Having set context, she should move on to identify strengths and weaknesses.",
+    "id": "Q958",
+    "ka": "6"
+  },
+  {
+    "question": "Harold has documented how factors external to the solution are restricting value realization. What task is he performing?",
+    "options": [
+      "Analyzing performance measures.",
+      "Assessing enterprise limitations",
+      "Assessing solution limitations.",
+      "Measure solution performance."
+    ],
+    "correct": "Assessing enterprise limitations",
+    "id": "Q959",
+    "ka": "6"
+  },
+  {
+    "question": "Which of the following is NOT a technique that is used to analyze performance measures?",
+    "options": [
+      "Observation.",
+      "Prototyping.",
+      "Survey.",
+      "Benchmarking."
+    ],
+    "correct": "Prototyping.",
+    "id": "Q960",
+    "ka": "6"
+  },
+  {
+    "question": "Which of the following are the inputs for the Measure Solution Performance task?",
+    "options": [
+      "Business objectives, implemented solution",
+      "Solution performance measures",
+      "Current state description, business objectives, potential value",
+      "Validation"
+    ],
+    "correct": "Business objectives, implemented solution",
+    "id": "Q961",
+    "ka": "6"
+  },
+  {
+    "question": "After solution performance measures are defined, who is responsible to decide which measures are used to evaluating the solution performance?",
+    "options": [
+      "The sponsor.",
+      "Project manager.",
+      "Any stakeholder with decision-making authority.",
+      "The business analyst."
+    ],
+    "correct": "The sponsor.",
+    "id": "Q962",
+    "ka": "6"
+  },
+  {
+    "question": "Which of the following is the explanation Haruto offered?",
+    "options": [
+      "Organizations don't have a clearly defined boundary which is very similar to an initiative or project team, which may be disbanded once its objectives are achieved",
+      "The terms \"organization\" and \"enterprise\" can be used interchangeably",
+      "A \"project\" is a type of \"organization\"",
+      "Organizations often have a clearly defined boundary and operate on a continuous basis, as opposed to an initiative or project team, which may be disbanded once its objectives are achieved"
+    ],
+    "correct": "Organizations often have a clearly defined boundary and operate on a continuous basis, as opposed to an initiative or project team, which may be disbanded once its objectives are achieved",
+    "id": "Q1863",
+    "ka": "0"
+  },
+  {
+    "question": "What is the key difference between an enterprise and an organization according to the BABOK?",
+    "options": [
+      "An organization can contain one or more enterprises",
+      "An enterprise can contain one or more organizations",
+      "An enterprise is a group of people working towards a common goal",
+      "The terms are synonymous and can be used interchangeably"
+    ],
+    "correct": "An enterprise can contain one or more organizations",
+    "id": "Q1876",
+    "ka": "0"
+  },
+  {
+    "question": "In business analysis planning and monitoring, the business analyst chooses an approach that provides adequate analysis for the change. This application describes which core concept of the BACCM?",
+    "options": [
+      "Need",
+      "Value",
+      "Context",
+      "Change"
+    ],
+    "correct": "Need",
+    "id": "Q1897",
+    "ka": "0"
+  },
+  {
+    "question": "The process of eliciting, documenting, and managing requirements throughout the life cycle of a project. The correct answer is: The practice of enabling change in an enterprise by defining needs and recommending solutions that deliver value to stakeholders. Susan is a business analyst developing a screen mock-up for a key stakeholder showing fields from a data model. Which of the following is true?",
+    "options": [
+      "Susan is assisting the architect and developer to complete their deliverables",
+      "Susan is defining the design of some aspect of the solution based upon elicited requirements",
+      "Susan is working both as a business analyst and a design architect",
+      "Susan is eliciting requirements and using the data model fields to understand user needs"
+    ],
+    "correct": "Susan is defining the design of some aspect of the solution based upon elicited requirements",
+    "id": "Q2889",
+    "ka": "0"
+  },
+  {
+    "question": "Which of the following is the best definition of a \"need\" which is an input to many BA tasks?",
+    "options": [
+      "The perceived gap between business goals and the current state environment",
+      "A problem or opportunity to be addressed",
+      "A need is synonymous with a requirement",
+      "A need is synonymous with business requirements"
+    ],
+    "correct": "A problem or opportunity to be addressed",
+    "id": "Q2913",
+    "ka": "0"
   }
 ]
