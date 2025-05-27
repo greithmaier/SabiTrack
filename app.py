@@ -46,7 +46,7 @@ def stats():
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                SELECT q_id, k_a, answer, correct, timestamp
+                SELECT id, ka, answer, correct, timestamp
                 FROM answers
             """)
             rows = cur.fetchall()
