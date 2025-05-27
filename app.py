@@ -40,7 +40,7 @@ def submit():
 
 @app.route("/stats")
 def stats():
-    if not session.get("logged_in"):
+    if "user" not in session:
         return redirect("/login")
 
     with get_conn() as conn:
