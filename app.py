@@ -141,7 +141,7 @@ def export_db():
                 mimetype='text/csv'
             )
 
-@app.route("/clear_db", methods=["POST"])
+@app.route("/clear_db")
 def clear_db():
     if "user" not in session:
         return redirect("/login")
