@@ -46,7 +46,7 @@ def stats():
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                SELECT question_id, knowledge_area, answer, correct, timestamp
+                SELECT question_id, knowledge_area, correct, timestamp
                 FROM answers
             """)
             rows = cur.fetchall()
@@ -55,12 +55,11 @@ def stats():
     by_week_ka = defaultdict(lambda: defaultdict(lambda: {"correct": 0, "total": 0}))
 
     for row in rows:
-        q_id, k_a, answer, correct, timestamp = row
+        q_id, k_a, is_correct, timestamp = row
         ts = timestamp if isinstance(timestamp, datetime) else datetime.strptime(timestamp, '%Y-%m-%d %H:%M:%S')
         year, week, _ = ts.isocalendar()
         label = f"KW-{week:02d}"
 
-        is_correct = answer == correct
         by_week[label]["total"] += 1
         by_week[label]["correct"] += int(is_correct)
 
