@@ -78,7 +78,6 @@
       color: #888;
     }
 
-    /* Modal */
     .modal {
       display: none;
       position: fixed;
@@ -115,7 +114,7 @@
 
   <h1>📘 SabiTrack – CBAP Prep</h1>
 
-  <form id="quiz-form">
+  <form id="quiz-form" method="post">
     <p><strong>🧠 {{ question['question'] }}</strong></p>
     {% for opt in question['options'] %}
       <label class="radio-option" style="display: block; padding: 0.5em; border-radius: 6px; cursor: pointer; transition: background 0.2s;">
@@ -144,7 +143,7 @@
     <div class="modal-content">
       <h2 id="resultTitle"></h2>
       <p id="resultMessage"></p>
-      <button onclick="submitForm()">Next ➡️</button>
+      <button id="nextButton">Next ➡️</button>
     </div>
   </div>
 
@@ -153,9 +152,10 @@
     const modal = document.getElementById("resultModal");
     const title = document.getElementById("resultTitle");
     const message = document.getElementById("resultMessage");
+    const nextButton = document.getElementById("nextButton");
 
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
+    function handleSubmit(event) {
+      event.preventDefault();
 
       const data = new FormData(form);
       const selected = data.get("answer");
@@ -170,12 +170,16 @@
       }
 
       modal.style.display = "flex";
-    });
+    }
 
     function submitForm() {
       modal.style.display = "none";
-      form.submit();
+      form.removeEventListener("submit", handleSubmit);
+      form.submit();  // normaler Submit – POST an Server
     }
+
+    form.addEventListener("submit", handleSubmit);
+    nextButton.addEventListener("click", submitForm);
   </script>
 
 </body>
