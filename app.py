@@ -83,8 +83,8 @@ def stats():
 
         # Neue Tagesstatistik (letzte 7 Tage)
     today = datetime.today()
-    day_labels = [(today - timedelta(days=i)).strftime('%a') for i in range(6, -1, -1)]  # ['Mo', 'Di', ..., 'So']
-    day_labels_reverse = list(reversed(day_labels))  # Chart.js erwartet chronologische Reihenfolge
+    # Heute ganz rechts, davor die 6 vorherigen Tage
+    rolling_days = [(today - timedelta(days=i)).strftime('%a') for i in range(6, -1, -1)]
 
     by_day = defaultdict(lambda: {"correct": 0, "total": 0})
 
@@ -98,7 +98,7 @@ def stats():
             by_day[label]["correct"] += int(row["correct"])
 
     day_stats = []
-    for label in day_labels_reverse:
+    for label in rolling_days:
         total = by_day[label]["total"]
         correct = by_day[label]["correct"]
         percentage = round((correct / total) * 100, 1) if total > 0 else 0
