@@ -10,11 +10,9 @@
       font-family: 'Segoe UI', sans-serif;
       background-color: #f9f5f1;
       color: #333;
-      margin: 0;
+      margin: 0 auto;
       padding: 1em;
       max-width: 800px;
-      margin-left: auto;
-      margin-right: auto;
     }
 
     h1 {
@@ -43,6 +41,39 @@
     .back-link:hover {
       text-decoration: underline;
     }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1em;
+      margin-top: 2.5em;
+      font-size: 0.9em;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #336699;
+      background: #f3f3f3;
+      padding: 0.5em 1em;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+
+    .nav a:hover {
+      background: #e0e0e0;
+    }
+
+    @media (max-width: 600px) {
+      .nav {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nav a {
+        text-align: center;
+      }
+    }
   </style>
 </head>
 <body>
@@ -51,14 +82,20 @@
   <canvas id="totalChart"></canvas>
   <canvas id="kaChart"></canvas>
 
-  <a href="/" class="back-link">🔙 Zurück zur Frage</a>
+  <div class="nav">
+    <a href="/export_db">📤 Export DB</a>
+    <a href="/import_db">📥 Import DB</a>
+    <a href="#" onclick="confirmClear()">🧹 Clear DB</a>
+    <a href="/quiz">⬅️ Back to Quiz</a>
+    <a href="/logout">🚪 Logout</a>
+  </div>
 
   <script>
     const weeklyScores = {{ weekly_scores|tojson }};
     const weeks = {{ weeks|tojson }};
     const kaScores = {{ ka_scores|tojson }};
 
-    // Gesamtscore Chart
+    // Gesamtscore-Chart
     new Chart(document.getElementById('totalChart'), {
       type: 'line',
       data: {
@@ -69,7 +106,7 @@
           fill: false,
           borderColor: '#4caf50',
           tension: 0.2,
-          pointRadius: 4,
+          pointRadius: 4
         }]
       },
       options: {
@@ -95,7 +132,7 @@
       fill: false,
       borderColor: kaColors[i % kaColors.length],
       tension: 0.2,
-      pointRadius: 3,
+      pointRadius: 3
     }));
 
     new Chart(document.getElementById('kaChart'), {
@@ -118,6 +155,12 @@
         }
       }
     });
+
+    function confirmClear() {
+      if (confirm("⚠️ Are you sure you want to delete all data? This cannot be undone.")) {
+        window.location.href = "/clear_db";
+      }
+    }
   </script>
 </body>
 </html>
