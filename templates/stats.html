@@ -1,48 +1,123 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
-  <title>Quiz Stats</title>
+  <meta charset="UTF-8">
+  <title>SabiTrack 📊 Fortschritt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="icon" href="{{ url_for('static', filename='enso_fancy.svg') }}" type="image/svg+xml">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f5f1;
+      color: #333;
+      margin: 0;
+      padding: 1em;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+    }
+
+    canvas {
+      margin-top: 2em;
+      background: #fff;
+      border-radius: 10px;
+      padding: 1em;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 100%;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 2em;
+      text-decoration: none;
+      color: #336699;
+      font-size: 1em;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-  <h1>Your Progress</h1>
-  <canvas id="quizChart" width="400" height="200"></canvas>
+  <h1>📊 Dein Fortschritt</h1>
+
+  <canvas id="totalChart"></canvas>
+  <canvas id="kaChart"></canvas>
+
+  <a href="/" class="back-link">🔙 Zurück zur Frage</a>
+
   <script>
-    const ctx = document.getElementById('quizChart').getContext('2d');
-    const quizChart = new Chart(ctx, {
-      type: 'bar',
+    const weeklyScores = {{ weekly_scores|tojson }};
+    const weeks = {{ weeks|tojson }};
+    const kaScores = {{ ka_scores|tojson }};
+
+    // Gesamtscore Chart
+    new Chart(document.getElementById('totalChart'), {
+      type: 'line',
       data: {
-        labels: ['Correct', 'Incorrect'],
+        labels: weeklyScores.map(s => s.week),
         datasets: [{
-          label: 'Answers',
-          data: [{{ correct }}, {{ incorrect }}],
-          backgroundColor: [
-            'rgba(75, 192, 192, 0.7)',
-            'rgba(255, 99, 132, 0.7)'
-          ],
-          borderColor: [
-            'rgba(75, 192, 192, 1)',
-            'rgba(255, 99, 132, 1)'
-          ],
-          borderWidth: 1
+          label: '✅ % Richtige pro Woche',
+          data: weeklyScores.map(s => s.percentage),
+          fill: false,
+          borderColor: '#4caf50',
+          tension: 0.2,
+          pointRadius: 4,
         }]
       },
       options: {
+        responsive: true,
         scales: {
-          y: { beginAtZero: true }
+          y: {
+            min: 0,
+            max: 100,
+            title: {
+              display: true,
+              text: '% richtig'
+            }
+          }
+        }
+      }
+    });
+
+    // Knowledge Area Chart
+    const kaColors = ['#f44336', '#3f51b5', '#ff9800', '#009688', '#9c27b0', '#607d8b', '#795548'];
+    const kaDatasets = Object.entries(kaScores).map(([ka, values], i) => ({
+      label: 'KA ' + ka,
+      data: values,
+      fill: false,
+      borderColor: kaColors[i % kaColors.length],
+      tension: 0.2,
+      pointRadius: 3,
+    }));
+
+    new Chart(document.getElementById('kaChart'), {
+      type: 'line',
+      data: {
+        labels: weeks,
+        datasets: kaDatasets
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: {
+            min: 0,
+            max: 100,
+            title: {
+              display: true,
+              text: '% richtig pro KA'
+            }
+          }
         }
       }
     });
   </script>
-  <br><br>
-  <p><a href="/export_db">Export DB</a></p>
-  <p><a href="/import_db">Import DB</a></p>
-  <form action="/clear_db" method="post" onsubmit="return confirm('Are you sure you want to clear all quiz data?');">
-    <button type="submit" style="margin-top: 1em; background-color: #e74c3c; color: white; border: none; padding: 0.5em 1em; border-radius: 5px; cursor: pointer;">
-        🗑️ Clear All Progress
-    </button>
-  </form><br>
-  <p><a href="/logout">Logout</a></p>
 </body>
 </html>
