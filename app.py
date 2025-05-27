@@ -13,30 +13,26 @@ PASSWORD = "mu123"
 
 app = Flask(__name__)
 app.secret_key = "mu-is-the-gate"  # keep secret in prod
-init_db()
 
 with open("questions.json") as f:
     QUESTIONS = json.load(f)
 
-@app.route("/")
+@app.route("/", methods=["GET", "POST"])
 def quiz():
     if "user" not in session:
         return redirect("/login")
+
+    if request.method == "POST":
+        q_id = request.form["q_id"]
+        k_a = request.form["k_a"]
+        correct = request.form["correct"]
+        user_answer = request.form["answer"]
+        is_correct = (user_answer == correct)
+        save_answer(q_id, k_a, is_correct)
+        return redirect(url_for("quiz"))
+
     question = random.choice(QUESTIONS)
     return render_template("quiz.html", question=question)
-
-@app.route("/submit", methods=["POST"])
-def submit():
-    if "user" not in session:
-        return redirect("/login")
-    q_id = request.form["q_id"]
-    k_a = request.form["k_a"]
-    correct = request.form["correct"]
-    user_answer = request.form["answer"]
-    is_correct = (user_answer == correct)
-    save_answer(q_id, k_a, is_correct)
-    return redirect("/")
-
 
 @app.route("/stats")
 def stats():
@@ -87,7 +83,6 @@ def stats():
 
     return render_template("stats.html", weekly_scores=weekly_scores, weeks=weeks_sorted, ka_scores=ka_scores)
 
-
 @app.route("/login", methods=["GET", "POST"])
 def login():
     if request.method == "POST":
@@ -130,7 +125,6 @@ def import_db():
         </form>
     '''
 
-
 @app.route("/export_db")
 def export_db():
     if "user" not in session:
@@ -156,7 +150,6 @@ def clear_db():
             cur.execute("DELETE FROM answers")
         conn.commit()
     return redirect("/stats")
-
 
 if __name__ == "__main__":
     app.run(debug=True)
