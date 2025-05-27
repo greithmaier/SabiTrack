@@ -81,6 +81,7 @@
 
   <canvas id="totalChart"></canvas>
   <canvas id="kaChart"></canvas>
+  <canvas id="dailyChart"></canvas>
 
   <div class="nav">
     <a href="/export_db">📤 Export DB</a>
@@ -91,10 +92,72 @@
   </div>
 
   <script>
+    const dayStats = {{ day_stats|tojson }};
     const weeklyScores = {{ weekly_scores|tojson }};
     const weeks = {{ weeks|tojson }};
     const kaScores = {{ ka_scores|tojson }};
 
+    // Tagesbasierter Kombi-Chart
+    new Chart(document.getElementById('dailyChart'), {
+      type: 'bar',
+      data: {
+        labels: dayStats.map(s => s.day),
+        datasets: [
+          {
+            type: 'line',
+            label: '% richtig',
+            data: dayStats.map(s => s.percentage),
+            borderColor: '#4caf50',
+            yAxisID: 'y1',
+            tension: 0.3,
+            pointRadius: 4,
+            fill: false
+          },
+          {
+            type: 'bar',
+            label: '# beantwortet',
+            data: dayStats.map(s => s.total),
+            backgroundColor: '#2196f3',
+            yAxisID: 'y2'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y1: {
+            type: 'linear',
+            position: 'left',
+            min: 0,
+            max: 100,
+            title: {
+              display: true,
+              text: '% richtig'
+            }
+          },
+          y2: {
+            type: 'linear',
+            position: 'right',
+            beginAtZero: true,
+            title: {
+              display: true,
+              text: '# beantwortet'
+            },
+            grid: {
+              drawOnChartArea: false
+            }
+          }
+        },
+        plugins: {
+          tooltip: {
+            mode: 'index',
+            intersect: false
+          }
+        }
+      }
+    });
+
+    
     // Gesamtscore-Chart
     new Chart(document.getElementById('totalChart'), {
       type: 'line',
