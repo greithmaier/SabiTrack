@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, redirect, session, url_for, send_file
 from db import init_db, save_answer, get_stats, get_conn
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 import json
 import random
 import io
@@ -81,7 +81,40 @@ def stats():
             pct = round((data["correct"] / data["total"]) * 100, 1) if data["total"] > 0 else 0
             ka_scores[ka].append(pct)
 
-    return render_template("stats.html", weekly_scores=weekly_scores, weeks=weeks_sorted, ka_scores=ka_scores)
+        # Neue Tagesstatistik (letzte 7 Tage)
+    today = datetime.today()
+    day_labels = [(today - timedelta(days=i)).strftime('%a') for i in range(6, -1, -1)]  # ['Mo', 'Di', ..., 'So']
+    day_labels_reverse = list(reversed(day_labels))  # Chart.js erwartet chronologische Reihenfolge
+
+    by_day = defaultdict(lambda: {"correct": 0, "total": 0})
+
+    for row in rows:
+        ts = row["timestamp"]
+        ts = ts if isinstance(ts, datetime) else datetime.strptime(ts, '%Y-%m-%d %H:%M:%S')
+        day_diff = (today.date() - ts.date()).days
+        if 0 <= day_diff < 7:
+            label = ts.strftime('%a')  # Mo, Di, Mi, ...
+            by_day[label]["total"] += 1
+            by_day[label]["correct"] += int(row["correct"])
+
+    day_stats = []
+    for label in day_labels_reverse:
+        total = by_day[label]["total"]
+        correct = by_day[label]["correct"]
+        percentage = round((correct / total) * 100, 1) if total > 0 else 0
+        day_stats.append({
+            "day": label,
+            "percentage": percentage,
+            "total": total
+        })
+
+    return render_template("stats.html", 
+        weekly_scores=weekly_scores, 
+        weeks=weeks_sorted, 
+        ka_scores=ka_scores,
+        day_stats=day_stats
+    )
+
 
 @app.route("/login", methods=["GET", "POST"])
 def login():
