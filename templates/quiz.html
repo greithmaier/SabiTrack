@@ -77,13 +77,45 @@
       font-size: 0.8em;
       color: #888;
     }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-content {
+      background-color: #fff;
+      padding: 2em;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 90%;
+      margin: auto;
+    }
+
+    .modal-content h2 {
+      margin-top: 0;
+    }
+
+    .modal-content button {
+      background-color: #336699;
+      margin-top: 1.5em;
+    }
   </style>
 </head>
 <body>
 
   <h1>📘 SabiTrack – CBAP Prep</h1>
 
-  <form method="POST" action="/submit">
+  <form id="quiz-form">
     <p><strong>🧠 {{ question['question'] }}</strong></p>
     {% for opt in question['options'] %}
       <label class="radio-option" style="display: block; padding: 0.5em; border-radius: 6px; cursor: pointer; transition: background 0.2s;">
@@ -91,7 +123,6 @@
         {{ opt }}
       </label>
     {% endfor %}
-
 
     <input type="hidden" name="q_id" value="{{ question['id'] }}">
     <input type="hidden" name="k_a" value="{{ question['ka'] }}">
@@ -107,6 +138,45 @@
   <footer>
     🌸 One question at a time, like a petal falling. Stay with it.
   </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="resultModal">
+    <div class="modal-content">
+      <h2 id="resultTitle"></h2>
+      <p id="resultMessage"></p>
+      <button onclick="submitForm()">Next ➡️</button>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById("quiz-form");
+    const modal = document.getElementById("resultModal");
+    const title = document.getElementById("resultTitle");
+    const message = document.getElementById("resultMessage");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const data = new FormData(form);
+      const selected = data.get("answer");
+      const correct = data.get("correct");
+
+      if (selected === correct) {
+        title.textContent = "✅ Yes! Absolut richtig!";
+        message.textContent = `Sehr gut! Die richtige Antwort war: "${correct}".`;
+      } else {
+        title.textContent = "❌ Nein, das war nicht korrekt.";
+        message.textContent = `Richtig wäre gewesen: "${correct}".`;
+      }
+
+      modal.style.display = "flex";
+    });
+
+    function submitForm() {
+      modal.style.display = "none";
+      form.submit();
+    }
+  </script>
 
 </body>
 </html>
