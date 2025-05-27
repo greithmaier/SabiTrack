@@ -55,8 +55,13 @@ def stats():
     by_week_ka = defaultdict(lambda: defaultdict(lambda: {"correct": 0, "total": 0}))
 
     for row in rows:
-        q_id, k_a, is_correct, timestamp = row
+        q_id = row["question_id"]
+        k_a = row["knowledge_area"]
+        is_correct = row["correct"]
+        timestamp = row["timestamp"]
+        
         ts = timestamp if isinstance(timestamp, datetime) else datetime.strptime(timestamp, '%Y-%m-%d %H:%M:%S')
+
         year, week, _ = ts.isocalendar()
         label = f"KW-{week:02d}"
 
