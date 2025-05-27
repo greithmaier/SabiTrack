@@ -1,5 +1,7 @@
 from flask import Flask, render_template, request, redirect, session, url_for, send_file
 from db import init_db, save_answer, get_stats, get_conn
+from collections import defaultdict
+from datetime import datetime
 import json
 import random
 import io
@@ -35,15 +37,52 @@ def submit():
     save_answer(q_id, k_a, is_correct)
     return redirect("/")
 
+
 @app.route("/stats")
 def stats():
-    if "user" not in session:
+    if not session.get("logged_in"):
         return redirect("/login")
-    data = get_stats()
-    correct = data["correct"]
-    total = data["total"]
-    incorrect = total - correct
-    return render_template("stats.html", correct=correct, incorrect=incorrect)
+
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("""
+                SELECT q_id, k_a, answer, correct, timestamp
+                FROM answers
+            """)
+            rows = cur.fetchall()
+
+    by_week = defaultdict(lambda: {"correct": 0, "total": 0})
+    by_week_ka = defaultdict(lambda: defaultdict(lambda: {"correct": 0, "total": 0}))
+
+    for row in rows:
+        q_id, k_a, answer, correct, timestamp = row
+        ts = timestamp if isinstance(timestamp, datetime) else datetime.strptime(timestamp, '%Y-%m-%d %H:%M:%S')
+        year, week, _ = ts.isocalendar()
+        label = f"KW-{week:02d}"
+
+        is_correct = answer == correct
+        by_week[label]["total"] += 1
+        by_week[label]["correct"] += int(is_correct)
+
+        by_week_ka[label][k_a]["total"] += 1
+        by_week_ka[label][k_a]["correct"] += int(is_correct)
+
+    weekly_scores = [
+        {"week": week, "percentage": round((data["correct"] / data["total"]) * 100, 1) if data["total"] > 0 else 0}
+        for week, data in sorted(by_week.items())
+    ]
+
+    ka_scores = defaultdict(list)
+    weeks_sorted = sorted(by_week.keys())
+
+    for ka in sorted({ka for wk in by_week_ka.values() for ka in wk}):
+        for week in weeks_sorted:
+            data = by_week_ka[week].get(ka, {"correct": 0, "total": 0})
+            pct = round((data["correct"] / data["total"]) * 100, 1) if data["total"] > 0 else 0
+            ka_scores[ka].append(pct)
+
+    return render_template("stats.html", weekly_scores=weekly_scores, weeks=weeks_sorted, ka_scores=ka_scores)
+
 
 @app.route("/login", methods=["GET", "POST"])
 def login():
