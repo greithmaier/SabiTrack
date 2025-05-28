@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request, redirect, session, url_for, send_file
 from db import init_db, save_answer, get_stats, get_conn
-from collections import defaultdict
+from collections import defaultdict, counter
 from datetime import datetime, timedelta
 import json
 import random
@@ -31,8 +31,42 @@ def quiz():
         save_answer(q_id, k_a, is_correct)
         return redirect(url_for("quiz"))
 
-    question = random.choice(QUESTIONS)
+    # Hole alle bisherigen Antworten
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("SELECT question_id, correct FROM answers")
+            all_answers = cur.fetchall()
+
+    # Baue Statistiken pro Frage
+    stats_by_qid = defaultdict(lambda: {"total": 0, "correct": 0})
+    for row in all_answers:
+        stats_by_qid[row["question_id"]]["total"] += 1
+        if row["correct"]:
+            stats_by_qid[row["question_id"]]["correct"] += 1
+
+    # Baue gewichtete Liste
+    weighted_questions = []
+    for q in QUESTIONS:
+        qid = q["id"]
+        stats = stats_by_qid.get(qid, {"total": 0, "correct": 0})
+
+        if stats["total"] == 0:
+            weight = 3  # noch nie beantwortet
+        elif stats["correct"] < stats["total"]:
+            weight = 2  # mindestens einmal falsch
+        else:
+            weight = 1  # immer korrekt
+
+        weighted_questions.extend([q] * weight)
+
+    # Falls alle gelöscht sind oder leere Datenbank
+    if not weighted_questions:
+        question = random.choice(QUESTIONS)
+    else:
+        question = random.choice(weighted_questions)
+
     return render_template("quiz.html", question=question)
+
 
 @app.route("/stats")
 def stats():
