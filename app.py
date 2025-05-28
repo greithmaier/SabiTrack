@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request, redirect, session, url_for, send_file
 from db import init_db, save_answer, get_stats, get_conn
-from collections import defaultdict, counter
+from collections import defaultdict, Counter
 from datetime import datetime, timedelta
 import json
 import random
