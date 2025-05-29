@@ -123,12 +123,14 @@
 
   <form id="quiz-form" method="post">
     <p><strong>🧠 {{ question['question'] }}</strong></p>
-    {% for opt in question['options'] %}
+    
+    {% for opt in question['shuffled_answers'] %}
       <label class="radio-option" style="display: block; padding: 0.5em; border-radius: 6px; cursor: pointer; transition: background 0.2s;">
         <input type="radio" name="answer" value="{{ opt }}" required style="margin-right: 0.5em;">
         {{ opt }}
       </label>
     {% endfor %}
+
 
     <input type="hidden" name="q_id" value="{{ question['id'] }}">
     <input type="hidden" name="k_a" value="{{ question['ka'] }}">
