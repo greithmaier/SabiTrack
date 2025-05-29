@@ -51,9 +51,9 @@ def quiz():
         stats = stats_by_qid.get(qid, {"total": 0, "correct": 0})
 
         if stats["total"] == 0:
-            weight = 3  # noch nie beantwortet
+            weight = 5  # noch nie beantwortet
         elif stats["correct"] < stats["total"]:
-            weight = 2  # mindestens einmal falsch
+            weight = 3  # mindestens einmal falsch
         else:
             weight = 1  # immer korrekt
 
@@ -65,7 +65,13 @@ def quiz():
     else:
         question = random.choice(weighted_questions)
 
+    # Antworten mischen
+    shuffled_answers = question["answers"][:]
+    random.shuffle(shuffled_answers)
+    question["shuffled_answers"] = shuffled_answers
+
     return render_template("quiz.html", question=question)
+
 
 
 @app.route("/stats")
