@@ -1,10 +1,3 @@
-from flask import Blueprint, render_template, request, redirect, session, url_for, current_app
-from db import save_answer, get_conn
-from collections import defaultdict
-import random
-
-quiz_bp = Blueprint("quiz", __name__)
-
 @quiz_bp.route("/", methods=["GET", "POST"])
 def quiz():
     if "user" not in session:
@@ -36,10 +29,15 @@ def quiz():
     for q in QUESTIONS:
         qid = q["id"]
         stats = stats_by_qid.get(qid, {"total": 0, "correct": 0})
+        total = stats["total"]
+        correct = stats["correct"]
+        incorrect = total - correct
 
-        if stats["total"] == 0:
+        if total == 0:
             weight = 5
-        elif stats["correct"] < stats["total"]:
+        elif incorrect > correct:
+            weight = 6
+        elif incorrect == correct:
             weight = 3
         else:
             weight = 1
