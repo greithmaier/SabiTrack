@@ -15,12 +15,26 @@ def get_access_token():
         "client_secret": UH_CLIENT_SECRET,
         "grant_type": "client_credentials"
     }
-    headers = {"Content-Type": "application/x-www-form-urlencoded"}
+    headers = {
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Accept": "application/json"
+    }
 
     response = requests.post(url, data=data, headers=headers)
-    response.raise_for_status()
-    return response.json()["access_token"]
     
+    print(f"Status code: {response.status_code}")
+    print(f"Response headers: {response.headers}")
+    print(f"Response text: {response.text}")
+
+    try:
+        response.raise_for_status()
+        json_resp = response.json()
+        print("Response JSON:", json_resp)
+        return json_resp.get("access_token")
+    except requests.HTTPError:
+        print("Failed to get access token.")
+        raise
+
 
 @ring_bp.route("/ring/fetch", methods=["GET"])
 def fetch_ring_data():
