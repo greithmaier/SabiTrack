@@ -1,5 +1,6 @@
 import os
 import psycopg2
+import json
 from psycopg2.extras import RealDictCursor
 from datetime import datetime
 
@@ -21,6 +22,13 @@ def init_db():
                 );
             """)
         conn.commit()
+
+
+def save_ring_data(data):
+    print("---- RING-DATEN (SIMULIERTES INSERT) ----")
+    print(json.dumps(data, indent=2, default=str))
+    print("-----------------------------------------")
+
 
 def save_answer(question_id, knowledge_area, correct):
     with get_conn() as conn:
