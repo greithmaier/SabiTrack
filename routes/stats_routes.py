@@ -70,7 +70,7 @@ def stats():
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                SELECT date, no_pm, intercourse_break, intercourse_today, mobile_limit, laptop_limit
+                SELECT date, no_pm, intercourse_break, mobile_limit, laptop_limit
                 FROM daily_routine
                 WHERE user_id = %s AND date >= CURRENT_DATE - INTERVAL '6 days'
                 ORDER BY date ASC
@@ -84,10 +84,10 @@ def stats():
         routine = next((r for r in routines if r["date"] == day_date), None)
 
         if routine:
-            # Assume each field counts as 1 point if truthy (adjust if your data is different)
-            score = sum(bool(routine[field]) for field in [
-                "no_pm", "intercourse_break", "intercourse_today", "mobile_limit", "laptop_limit"
-            ])
+            # Only count if the field equals "Yes"
+            score = sum(1 for field in [
+                "no_pm", "intercourse_break", "mobile_limit", "laptop_limit"
+            ] if routine[field] == "Yes")
         else:
             score = 0
 
