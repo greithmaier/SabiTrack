@@ -14,7 +14,8 @@ def get_access_token():
         "client_id": UH_CLIENT_ID,
         "client_secret": UH_CLIENT_SECRET,
         "grant_type": "client_credentials",
-        "redirect_uri": "https://sabitrack.onrender.com/"
+        "redirect_uri": "https://sabitrack.onrender.com/",
+        "name": "SabiTrack"
     }
     headers = {
         "Content-Type": "application/x-www-form-urlencoded",
