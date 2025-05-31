@@ -28,7 +28,6 @@ def init_db():
                     user_id TEXT NOT NULL,
                     no_pm TEXT,
                     intercourse_break TEXT,
-                    intercourse_today TEXT,
                     mobile_limit TEXT,
                     laptop_limit TEXT,
                     UNIQUE (date, user_id)
@@ -41,14 +40,13 @@ def save_daily_routine(user_id, data):
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                INSERT INTO daily_routine (user_id, no_pm, intercourse_break, intercourse_today, mobile_limit, laptop_limit)
+                INSERT INTO daily_routine (user_id, no_pm, intercourse_break, mobile_limit, laptop_limit)
                 VALUES (%s, %s, %s, %s, %s, %s)
                 ON CONFLICT (date, user_id) DO NOTHING;
             """, (
                 user_id,
                 data["no_pm"],
                 data["intercourse_break"],
-                data["intercourse_today"],
                 data["mobile_limit"],
                 data["laptop_limit"],
             ))
