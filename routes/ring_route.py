@@ -22,7 +22,7 @@ def get_access_token():
     
     print(f"Status code: {response.status_code}")
     print(f"Response headers: {response.headers}")
-    print(f"Response text: {response.text}")e
+    print(f"Response text: {response.text}")
 
     response.raise_for_status()
     json_resp = response.json()
