@@ -82,7 +82,7 @@
   <canvas id="dailyChart"></canvas>
   <canvas id="totalChart"></canvas>
   <canvas id="kaChart"></canvas>
-  
+  <canvas id="routineChart"></canvas>  
 
   <div class="nav">
     <a href="/export_db">📤 Export DB</a>
@@ -219,6 +219,42 @@
         }
       }
     });
+
+    const routineStats = {{ routine_stats|tojson }};
+    
+    new Chart(document.getElementById('routineChart'), {
+      type: 'bar',
+      data: {
+        labels: routineStats.map(s => s.day),
+        datasets: [{
+          label: '🌱 Routine Score',
+          data: routineStats.map(s => s.score),
+          backgroundColor: '#8bc34a'
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: {
+            beginAtZero: true,
+            suggestedMax: 5,
+            stepSize: 1,
+            title: {
+              display: true,
+              text: 'Score (max = number of routine questions)'
+            }
+          }
+        },
+        plugins: {
+          tooltip: {
+            callbacks: {
+              label: (context) => `🌞 ${context.raw} Routine-Punkte`
+            }
+          }
+        }
+      }
+    });
+
 
     function confirmClear() {
       if (confirm("⚠️ Are you sure you want to delete all data? This cannot be undone.")) {
