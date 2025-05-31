@@ -16,14 +16,13 @@ def get_access_token():
         "grant_type": "client_credentials"
     }
     headers = {
-        "Content-Type": "application/x-www-form-urlencoded",
-        "Accept": "application/json"
+        "Content-Type": "application/x-www-form-urlencoded"
     }
     response = requests.post(url, data=data, headers=headers)
     
     print(f"Status code: {response.status_code}")
     print(f"Response headers: {response.headers}")
-    print(f"Response text: {response.text}")
+    print(f"Response text: {response.text}")e
 
     response.raise_for_status()
     json_resp = response.json()
