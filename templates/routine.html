@@ -1,0 +1,115 @@
+<!-- templates/routine.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌿 Daily Routine – SabiTrack</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="{{ url_for('static', filename='enso_fancy.svg') }}" type="image/svg+xml">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f7f4;
+      color: #333;
+      padding: 1em;
+      max-width: 600px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+    }
+    form {
+      background-color: #fff;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 1em;
+      font-weight: bold;
+    }
+    select, input[type="radio"] {
+      margin-top: 0.5em;
+    }
+    button {
+      margin-top: 1.5em;
+      padding: 0.6em 1.2em;
+      font-size: 1em;
+      background-color: #336699;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #29527a;
+    }
+    footer {
+      text-align: center;
+      margin-top: 3em;
+      font-size: 0.8em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌿 Daily Routine Check-in</h1>
+
+  {% if already_submitted %}
+    <p>You already submitted your routine today. See you tomorrow! 🌅</p>
+  {% else %}
+    <form method="post">
+      <label>Followed No-PM Guideline:
+        <select name="no_pm" required>
+          <option value="">-- Select --</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+      </label>
+
+      <label>Followed 36h Intercourse-Break:
+        <select name="intercourse_break" required>
+          <option value="">-- Select --</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+      </label>
+
+      <label>Had intercourse today:
+        <select name="intercourse_today" required>
+          <option value="">-- Select --</option>
+          <option value="Morning">Morning</option>
+          <option value="Mid-Day">Mid-Day</option>
+          <option value="Evening">Evening</option>
+          <option value="Abstinent">Abstinent</option>
+        </select>
+      </label>
+
+      <label>Kept Mobile Data Limit of 20min:
+        <select name="mobile_limit" required>
+          <option value="">-- Select --</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+      </label>
+
+      <label>Kept Private Laptop Limit of 40min:
+        <select name="laptop_limit" required>
+          <option value="">-- Select --</option>
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+      </label>
+
+      <button type="submit">Submit 🌱</button>
+    </form>
+  {% endif %}
+
+  <footer>
+    🌸 Daily practice roots the path. Trust the habit.
+  </footer>
+
+</body>
+</html>
