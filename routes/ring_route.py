@@ -1,0 +1,43 @@
+import os
+import requests
+from flask import Blueprint, jsonify
+from db import save_ring_data
+
+ring = Blueprint("ring", __name__)
+
+UH_CLIENT_ID = os.getenv("UH_CLIENT_ID")
+UH_CLIENT_SECRET = os.getenv("UH_CLIENT_SECRET")
+
+def get_access_token():
+    response = requests.post("https://ops.ultrahuman.com/api/v1/client_application",
+        json={
+            "client_id": UH_CLIENT_ID,
+            "client_secret": UH_CLIENT_SECRET,
+            "grant_type": "client_credentials"
+        })
+
+    response.raise_for_status()
+    return response.json()["access_token"]
+
+@ring.route("/ring/fetch", methods=["GET"])
+def fetch_ring_data():
+    token = get_access_token()
+    headers = {"Authorization": f"Bearer {token}"}
+
+    response = requests.get("https://api.ultrahuman.com/v1/fitness/ring-data", headers=headers)
+    response.raise_for_status()
+    results = response.json().get("data", [])
+
+    for entry in results:
+        save_ring_data({
+            "user_id": entry.get("user_id"),
+            "date": entry.get("date"),
+            "sleep_score": entry.get("sleep_score"),
+            "recovery_score": entry.get("recovery_score"),
+            "movement_score": entry.get("movement_score"),
+            "heart_rate": entry.get("heart_rate_avg"),
+            "hrv": entry.get("hrv_avg"),
+            "temperature": entry.get("temperature_deviation")
+        })
+
+    return jsonify({"status": "success", "entries_saved": len(results)})
