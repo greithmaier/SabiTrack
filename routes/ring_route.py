@@ -9,15 +9,18 @@ UH_CLIENT_ID = os.getenv("UH_CLIENT_ID")
 UH_CLIENT_SECRET = os.getenv("UH_CLIENT_SECRET")
 
 def get_access_token():
-    response = requests.post("https://ops.ultrahuman.com/api/v1/client_application",
-        json={
-            "client_id": UH_CLIENT_ID,
-            "client_secret": UH_CLIENT_SECRET,
-            "grant_type": "client_credentials"
-        })
+    url = "https://ops.ultrahuman.com/api/v1/client_application"
+    data = {
+        "client_id": UH_CLIENT_ID,
+        "client_secret": UH_CLIENT_SECRET,
+        "grant_type": "client_credentials"
+    }
+    headers = {"Content-Type": "application/x-www-form-urlencoded"}
 
+    response = requests.post(url, data=data, headers=headers)
     response.raise_for_status()
     return response.json()["access_token"]
+    
 
 @ring_bp.route("/ring/fetch", methods=["GET"])
 def fetch_ring_data():
