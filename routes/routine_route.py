@@ -14,7 +14,6 @@ def routine():
         data = {
             "no_pm": request.form["no_pm"],
             "intercourse_break": request.form["intercourse_break"],
-            "intercourse_today": request.form["intercourse_today"],
             "mobile_limit": request.form["mobile_limit"],
             "laptop_limit": request.form["laptop_limit"],
         }
