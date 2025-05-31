@@ -3,7 +3,7 @@ import requests
 from flask import Blueprint, jsonify
 from db import save_ring_data
 
-ring = Blueprint("ring_bp", __name__)
+ring_bp = Blueprint("ring", __name__)
 
 UH_CLIENT_ID = os.getenv("UH_CLIENT_ID")
 UH_CLIENT_SECRET = os.getenv("UH_CLIENT_SECRET")
@@ -19,7 +19,7 @@ def get_access_token():
     response.raise_for_status()
     return response.json()["access_token"]
 
-@ring.route("/ring/fetch", methods=["GET"])
+@ring_bp.route("/ring/fetch", methods=["GET"])
 def fetch_ring_data():
     token = get_access_token()
     headers = {"Authorization": f"Bearer {token}"}
