@@ -3,7 +3,7 @@ import requests
 from flask import Blueprint, jsonify
 from db import save_ring_data
 
-ring = Blueprint("ring", __name__)
+ring = Blueprint("ring_bp", __name__)
 
 UH_CLIENT_ID = os.getenv("UH_CLIENT_ID")
 UH_CLIENT_SECRET = os.getenv("UH_CLIENT_SECRET")
