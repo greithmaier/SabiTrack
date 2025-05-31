@@ -9,24 +9,18 @@ stats_bp = Blueprint("stats", __name__)
 def stats():
     if "user" not in session:
         return redirect("/login")
+    
+    user_id = session["user"]
 
+    # === Quiz answer stats ===
     with get_conn() as conn:
         with conn.cursor() as cur:
-            # Existing query for quiz answers
             cur.execute("""
                 SELECT question_id, knowledge_area, correct, timestamp
                 FROM answers
             """)
             rows = cur.fetchall()
 
-            # New: Query routine data (adjust table/column names to your schema)
-            cur.execute("""
-                SELECT question_id, answer, timestamp
-                FROM routine_answers
-            """)
-            routine_rows = cur.fetchall()
-
-    # Existing processing for quiz answers
     by_week = defaultdict(lambda: {"correct": 0, "total": 0})
     by_week_ka = defaultdict(lambda: defaultdict(lambda: {"correct": 0, "total": 0}))
 
@@ -71,26 +65,41 @@ def stats():
         percentage = round((correct / total) * 100, 1) if total > 0 else 0
         day_stats.append({"day": label, "percentage": percentage, "total": total})
 
-    # === NEW: process routine data ===
-    # Aggregate routine answers by date (sum of positive answers per day)
-    routine_by_day = defaultdict(int)
-
-    for r in routine_rows:
-        ts = r["timestamp"] if isinstance(r["timestamp"], datetime) else datetime.strptime(r["timestamp"], '%Y-%m-%d %H:%M:%S')
-        day_str = ts.strftime('%Y-%m-%d')
-        # Assuming `answer` is boolean/int: 1 for done, 0 for not done
-        routine_by_day[day_str] += int(r["answer"])
-
-    # Convert dict to sorted list for template
+    # === New: Fetch routine data for current user for last 7 days ===
     routine_stats = []
-    for day in sorted(routine_by_day.keys()):
-        routine_stats.append({"day": day, "score": routine_by_day[day]})
+    with get_conn() as conn:
+        with conn.cursor() as cur:
+            cur.execute("""
+                SELECT date, no_pm, intercourse_break, intercourse_today, mobile_limit, laptop_limit
+                FROM daily_routine
+                WHERE user_id = %s AND date >= CURRENT_DATE - INTERVAL '6 days'
+                ORDER BY date ASC
+            """, (user_id,))
+            routines = cur.fetchall()
 
-    return render_template(
-        "stats.html",
-        weekly_scores=weekly_scores,
-        weeks=weeks_sorted,
+    # Compute a simple "score" per day: count how many routine flags are positive / truthy
+    for i in range(7):
+        day_date = (today - timedelta(days=6 - i)).date()
+        # find routine record for that date or empty
+        routine = next((r for r in routines if r["date"] == day_date), None)
+
+        if routine:
+            # Assume each field counts as 1 point if truthy (adjust if your data is different)
+            score = sum(bool(routine[field]) for field in [
+                "no_pm", "intercourse_break", "intercourse_today", "mobile_limit", "laptop_limit"
+            ])
+        else:
+            score = 0
+
+        routine_stats.append({
+            "day": day_date.strftime('%a'),
+            "score": score
+        })
+
+    return render_template("stats.html", 
+        weekly_scores=weekly_scores, 
+        weeks=weeks_sorted, 
         ka_scores=ka_scores,
         day_stats=day_stats,
-        routine_stats=routine_stats  # <-- pass routine data here
+        routine_stats=routine_stats
     )
