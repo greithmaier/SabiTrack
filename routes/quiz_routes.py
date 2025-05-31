@@ -1,3 +1,10 @@
+from flask import Blueprint, render_template, request, redirect, url_for, session, current_app
+from collections import defaultdict
+from db import get_conn, save_answer
+import random
+
+quiz_bp = Blueprint("quiz", __name__)
+
 @quiz_bp.route("/", methods=["GET", "POST"])
 def quiz():
     if "user" not in session:
