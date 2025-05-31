@@ -7,6 +7,7 @@ from routes.stats_routes import stats_bp
 from routes.auth_routes import auth_bp
 from routes.db_routes import db_bp
 from routes.ring_route import ring_bp
+from routes.routine_route import routine_bp
 
 init_db()
 
@@ -19,6 +20,7 @@ with open("questions.json") as f:
 app.config["QUESTIONS"] = QUESTIONS
 
 # Blueprints registrieren
+app.register_blueprint(routine_bp)
 app.register_blueprint(ring_bp)
 app.register_blueprint(quiz_bp)
 app.register_blueprint(stats_bp)
