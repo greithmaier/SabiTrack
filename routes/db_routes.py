@@ -51,10 +51,15 @@ def generate_insert_statements(cur, table):
     columns = rows[0].keys()
     lines = []
     for row in rows:
-        values = [
-            "NULL" if row[col] is None else f"'{str(row[col]).replace(\"'\", \"''\")}'"
-            for col in columns
-        ]
+        values = []
+        for col in columns:
+            val = row[col]
+            if val is None:
+                values.append("NULL")
+            else:
+                safe_val = str(val).replace("'", "''")  # do the replace *outside* the f-string
+                values.append(f"'{safe_val}'")          # now use f-string safely
+
         lines.append(
             f'INSERT INTO "{table}" ({", ".join(columns)}) VALUES ({", ".join(values)});'
         )
