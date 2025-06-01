@@ -41,7 +41,10 @@ def export_db():
                     default = col["column_default"]
             
                     line = f'  "{col_name}" {data_type}'
-                    if default:
+                    # Spezielle Behandlung für SERIAL-Spalten
+                    if col_name == "id" and default and 'nextval' in default:
+                        line += " SERIAL"
+                    elif default:
                         line += f" DEFAULT {default}"
                     if not is_nullable:
                         line += " NOT NULL"
