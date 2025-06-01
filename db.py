@@ -41,7 +41,7 @@ def save_daily_routine(user_id, data):
         with conn.cursor() as cur:
             cur.execute("""
                 INSERT INTO daily_routine (user_id, no_pm, intercourse_break, mobile_limit, laptop_limit)
-                VALUES (%s, %s, %s, %s, %s, %s)
+                VALUES (%s, %s, %s, %s, %s)
                 ON CONFLICT (date, user_id) DO NOTHING;
             """, (
                 user_id,
