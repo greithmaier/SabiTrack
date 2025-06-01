@@ -4,51 +4,81 @@ import io
 
 db_bp = Blueprint("db", __name__)
 
-@db_bp.route("/import_db", methods=["GET", "POST"])
-def import_db():
-    if "user" not in session:
-        return redirect("/login")
-    if request.method == "POST":
-        f = request.files.get("file")
-        if not f:
-            return "No file", 400
-        content = f.stream.read().decode()
-        with get_conn() as conn:
-            with conn.cursor() as cur:
-                cur.execute("DELETE FROM answers")
-                cur.copy_expert("COPY answers FROM STDIN WITH CSV HEADER", io.StringIO(content))
-            conn.commit()
-        return redirect("/stats")
-    return '''
-        <h2>Upload DB dump (CSV)</h2>
-        <form method="post" enctype="multipart/form-data">
-            <input type="file" name="file" accept=".csv" required>
-            <button type="submit">Upload</button>
-        </form>
-    '''
 
 @db_bp.route("/export_db")
 def export_db():
     if "user" not in session:
         return redirect("/login")
+
+    output = io.StringIO()
     with get_conn() as conn:
         with conn.cursor() as cur:
-            output = io.StringIO()
-            cur.copy_expert("COPY answers TO STDOUT WITH CSV HEADER", output)
-            output.seek(0)
-            return send_file(
-                io.BytesIO(output.read().encode()),
-                download_name="quizmu_export.csv",
-                as_attachment=True,
-                mimetype="text/csv"
-            )
+            output.write("-- DROP & CREATE TABLES\n\n")
 
-@db_bp.route("/clear_db")
-def clear_db():
+            cur.execute("SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'")
+            tables = [row['table_name'] for row in cur.fetchall()]
+
+            for table in tables:
+                output.write(f'DROP TABLE IF EXISTS "{table}" CASCADE;\n')
+
+            output.write("\n-- TABLE DEFINITIONS\n\n")
+
+            # Achtung: Diese Funktion pg_get_tabledef gibt es erst ab PostgreSQL 15!
+            for table in tables:
+                try:
+                    cur.execute(f"SELECT pg_get_tabledef('{table}'::regclass)")
+                    definition = cur.fetchone()[0]
+                    output.write(definition + ";\n\n")
+                except:
+                    output.write(f"-- Definition für Tabelle '{table}' konnte nicht automatisch ermittelt werden.\n\n")
+
+            output.write("-- INSERT DATA\n\n")
+            for table in tables:
+                cur.execute(f"SELECT * FROM {table}")
+                rows = cur.fetchall()
+                if not rows:
+                    continue
+                columns = rows[0].keys()
+                for row in rows:
+                    values = [repr(row[col]) if row[col] is not None else 'NULL' for col in columns]
+                    values_str = ", ".join(values)
+                    output.write(f'INSERT INTO "{table}" ({", ".join(columns)}) VALUES ({values_str});\n')
+
+    output.seek(0)
+    return send_file(
+        io.BytesIO(output.read().encode()),
+        download_name="quizmu_dump.sql",
+        as_attachment=True,
+        mimetype="application/sql"
+    )
+
+
+@db_bp.route("/import_db", methods=["GET", "POST"])
+def import_db():
     if "user" not in session:
         return redirect("/login")
-    with get_conn() as conn:
-        with conn.cursor() as cur:
-            cur.execute("DELETE FROM answers")
-        conn.commit()
-    return redirect("/stats")
+
+    if request.method == "POST":
+        f = request.files.get("file")
+        if not f:
+            return "No file", 400
+
+        content = f.stream.read().decode()
+
+        try:
+            with get_conn() as conn:
+                with conn.cursor() as cur:
+                    cur.execute(content)
+                conn.commit()
+        except Exception as e:
+            return f"Fehler beim Ausführen des SQL-Dumps: {str(e)}", 500
+
+        return redirect("/stats")
+
+    return '''
+        <h2>Upload SQL Dump</h2>
+        <form method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".sql" required>
+            <button type="submit">Upload</button>
+        </form>
+    '''
