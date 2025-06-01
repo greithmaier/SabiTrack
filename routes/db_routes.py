@@ -22,15 +22,34 @@ def export_db():
                 output.write(f'DROP TABLE IF EXISTS "{table}" CASCADE;\n')
 
             output.write("\n-- TABLE DEFINITIONS\n\n")
-
-            # Achtung: Diese Funktion pg_get_tabledef gibt es erst ab PostgreSQL 15!
+            
             for table in tables:
-                try:
-                    cur.execute(f"SELECT pg_get_tabledef('{table}'::regclass)")
-                    definition = cur.fetchone()[0]
-                    output.write(definition + ";\n\n")
-                except:
-                    output.write(f"-- Definition für Tabelle '{table}' konnte nicht automatisch ermittelt werden.\n\n")
+                output.write(f"CREATE TABLE IF NOT EXISTS \"{table}\" (\n")
+                cur.execute("""
+                    SELECT column_name, data_type, is_nullable, column_default
+                    FROM information_schema.columns
+                    WHERE table_name = %s AND table_schema = 'public'
+                    ORDER BY ordinal_position
+                """, (table,))
+                columns = cur.fetchall()
+            
+                col_defs = []
+                for col in columns:
+                    col_name = col["column_name"]
+                    data_type = col["data_type"].upper()
+                    is_nullable = col["is_nullable"] == "YES"
+                    default = col["column_default"]
+            
+                    line = f'  "{col_name}" {data_type}'
+                    if default:
+                        line += f" DEFAULT {default}"
+                    if not is_nullable:
+                        line += " NOT NULL"
+                    col_defs.append(line)
+            
+                output.write(",\n".join(col_defs))
+                output.write("\n);\n\n")
+
 
             output.write("-- INSERT DATA\n\n")
             for table in tables:
