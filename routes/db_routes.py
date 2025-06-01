@@ -52,7 +52,7 @@ def generate_insert_statements(cur, table):
     lines = []
     for row in rows:
         values = [
-            f"'{str(row[col]).replace('\'', '\'\'')}'" if row[col] is not None else 'NULL'
+            f"'{str(row[col]).replace(\"'\", \"''\")}'" if row[col] is not None else 'NULL'
             for col in columns
         ]
         lines.append(
