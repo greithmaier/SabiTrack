@@ -2,7 +2,7 @@ import os
 import psycopg2
 import json
 from psycopg2.extras import RealDictCursor
-from datetime import datetime
+from datetime import datetime, date
 
 DATABASE_URL = os.environ["DATABASE_URL"]
 
@@ -35,15 +35,16 @@ def init_db():
             """)
         conn.commit()
 
-
 def save_daily_routine(user_id, data):
+    today = date.today()
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                INSERT INTO daily_routine (user_id, no_pm, intercourse_break, mobile_limit, laptop_limit)
-                VALUES (%s, %s, %s, %s, %s)
+                INSERT INTO daily_routine (date, user_id, no_pm, intercourse_break, mobile_limit, laptop_limit)
+                VALUES (%s, %s, %s, %s, %s, %s)
                 ON CONFLICT (date, user_id) DO NOTHING;
             """, (
+                today,
                 user_id,
                 data["no_pm"],
                 data["intercourse_break"],
@@ -51,6 +52,7 @@ def save_daily_routine(user_id, data):
                 data["laptop_limit"],
             ))
         conn.commit()
+
 
 
 def has_routine_today(user_id):
