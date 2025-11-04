@@ -171,26 +171,35 @@
 
   function handleSubmit(event) {
     event.preventDefault();
-
+  
     const data = new FormData(form);
     const selected = data.get("answer");
     const correct = data.get("correct");
-
+    const explanation = data.get("explanation"); // optionales Feld
+  
     // Zeige Enso
     modal.style.display = "flex";
     ensoPhase.style.display = "block";
     resultPhase.style.display = "none";
-
+  
     setTimeout(() => {
       ensoPhase.style.display = "none";
       resultPhase.style.display = "block";
-
+  
       if (selected === correct) {
         title.textContent = "✅ Korrekt.";
         message.textContent = `${correct}`;
       } else {
         title.textContent = "❌ Leider nein.";
         message.textContent = `Richtig ist: ${correct}.`;
+      }
+  
+      // Nur anzeigen, wenn explanation vorhanden ist
+      if (explanation) {
+        const explanationElem = document.createElement("div");
+        explanationElem.style.marginTop = "0.5em";
+        explanationElem.textContent = explanation;
+        message.appendChild(explanationElem);
       }
     }, 3000); // 3 Sekunden
   }
